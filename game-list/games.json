@@ -10,9 +10,12 @@
         "categories": [
           "simulation",
           "casual",
+          "adventure",
+          "building",
+          "party",
           "sandbox",
-          "minecraft",
-          "roblox"
+          "roblox",
+          "minecraft"
         ],
         "need_login_google": false,
         "status": 1
@@ -30,26 +33,30 @@
         "status": 1
       },
       {
-        "id": 88,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.supercell.clashroyale_20261125.webp",
-        "package_name": "com.supercell.clashroyale",
-        "title": "Clash Royale",
-        "categories": [
-          "strategy",
-          "tower_defense"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
         "id": 65,
         "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.supercell.brawlstars_20261125.webp",
         "package_name": "com.supercell.brawlstars",
         "title": "Brawl Stars",
         "categories": [
           "action",
+          "casual",
           "shooter",
-          "tactical_shooter"
+          "battle_royale",
+          "tactical_shooter",
+          "moba"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 88,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.supercell.clashroyale_20261125.webp",
+        "package_name": "com.supercell.clashroyale",
+        "title": "Clash Royale",
+        "categories": [
+          "strategy",
+          "card",
+          "tower_defense"
         ],
         "need_login_google": false,
         "status": 1
@@ -77,42 +84,17 @@
         "status": 1
       },
       {
-        "id": 59,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.epicgames.fortnite_20261125.webp",
-        "package_name": "com.epicgames.fortnite",
-        "title": "Fortnite",
-        "categories": [
-          "action",
-          "shooter",
-          "tactical_shooter",
-          "fortnite"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
         "id": 58,
         "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.ea.gp.fifamobile_20261125.webp",
         "package_name": "com.ea.gp.fifamobile",
         "title": "EA SPORTS FC Soccer Mobile 27",
         "categories": [
+          "simulation",
           "sports&racing",
           "sports",
           "soccer"
         ],
         "need_login_google": true,
-        "status": 1
-      },
-      {
-        "id": 1335,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.google.android.youtube_20261125.webp",
-        "package_name": "com.google.android.youtube",
-        "title": "YouTube",
-        "categories": [
-          "apps",
-          "video_players_&_editors"
-        ],
-        "need_login_google": false,
         "status": 1
       },
       {
@@ -141,40 +123,32 @@
         "status": 1
       },
       {
-        "id": 86,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.innersloth.spacemafia_20261125.webp",
-        "package_name": "com.innersloth.spacemafia",
-        "title": "Among Us",
+        "id": 59,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.epicgames.fortnite_20261125.webp",
+        "package_name": "com.epicgames.fortnite",
+        "title": "Fortnite",
         "categories": [
-          "strategy",
-          "asymmetrical_battle_arena"
+          "action",
+          "shooter",
+          "building",
+          "battle_royale",
+          "co-op",
+          "tactical_shooter",
+          "sandbox",
+          "survival",
+          "fortnite"
         ],
         "need_login_google": false,
         "status": 1
       },
       {
-        "id": 35,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/jp.konami.pesam_20261125.webp",
-        "package_name": "jp.konami.pesam",
-        "title": "eFootball™",
+        "id": 1335,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.google.android.youtube_20261125.webp",
+        "package_name": "com.google.android.youtube",
+        "title": "YouTube",
         "categories": [
-          "sports&racing",
-          "sports",
-          "soccer"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1325,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.ProjectMoon.LimbusCompany_20261125.webp",
-        "package_name": "com.ProjectMoon.LimbusCompany",
-        "title": "Limbus Company",
-        "categories": [
-          "rpg",
-          "strategy",
-          "role_playing",
-          "turn-based_rpg"
+          "apps",
+          "video_players_&_editors"
         ],
         "need_login_google": false,
         "status": 1
@@ -188,6 +162,12 @@
           "action",
           "anime",
           "rpg",
+          "adventure",
+          "puzzle",
+          "card",
+          "building",
+          "co-op",
+          "open_world",
           "role_playing",
           "action_role-playing"
         ],
@@ -195,42 +175,15 @@
         "status": 1
       },
       {
-        "id": 1308,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.ea.gp.maddennfl21mobile_20261125.webp",
-        "package_name": "com.ea.gp.maddennfl21mobile",
-        "title": "Madden NFL 27 Mobile Football",
+        "id": 35,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/jp.konami.pesam_20261125.webp",
+        "package_name": "jp.konami.pesam",
+        "title": "eFootball™",
         "categories": [
+          "simulation",
           "sports&racing",
           "sports",
-          "casual",
-          "american_football"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 47,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.devsisters.ck_20261125.webp",
-        "package_name": "com.devsisters.ck",
-        "title": "CookieRun: Kingdom",
-        "categories": [
-          "rpg",
-          "strategy",
-          "role_playing",
-          "action-strategy"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 56,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.supercell.clashofclans_20261125.webp",
-        "package_name": "com.supercell.clashofclans",
-        "title": "Clash of Clans",
-        "categories": [
-          "strategy",
-          "casual",
-          "build_&_battle"
+          "soccer"
         ],
         "need_login_google": false,
         "status": 1
@@ -249,14 +202,100 @@
         "status": 1
       },
       {
-        "id": 1174,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/jp.pokemon.pokemontcgp_20261125.webp",
-        "package_name": "jp.pokemon.pokemontcgp",
-        "title": "Pokémon TCG Pocket",
+        "id": 1308,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.ea.gp.maddennfl21mobile_20261125.webp",
+        "package_name": "com.ea.gp.maddennfl21mobile",
+        "title": "Madden NFL 27 Mobile Football",
         "categories": [
+          "simulation",
+          "strategy",
+          "sports&racing",
+          "sports",
           "casual",
-          "card",
-          "card_battler"
+          "american_football"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 86,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.innersloth.spacemafia_20261125.webp",
+        "package_name": "com.innersloth.spacemafia",
+        "title": "Among Us",
+        "categories": [
+          "strategy",
+          "casual",
+          "party",
+          "asymmetrical_battle_arena"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 47,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.devsisters.ck_20261125.webp",
+        "package_name": "com.devsisters.ck",
+        "title": "CookieRun: Kingdom",
+        "categories": [
+          "rpg",
+          "simulation",
+          "strategy",
+          "adventure",
+          "tycoon",
+          "building",
+          "action-strategy",
+          "role_playing"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1325,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.ProjectMoon.LimbusCompany_20261125.webp",
+        "package_name": "com.ProjectMoon.LimbusCompany",
+        "title": "Limbus Company",
+        "categories": [
+          "anime",
+          "rpg",
+          "strategy",
+          "adventure",
+          "roguelike",
+          "horror",
+          "turn-based_rpg",
+          "role_playing"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 3,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.HoYoverse.hkrpgoversea_20261125.webp",
+        "package_name": "com.HoYoverse.hkrpgoversea",
+        "title": "Honkai: Star Rail",
+        "categories": [
+          "anime",
+          "rpg",
+          "strategy",
+          "casual",
+          "adventure",
+          "roguelike",
+          "turn-based_rpg",
+          "role_playing"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 56,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.supercell.clashofclans_20261125.webp",
+        "package_name": "com.supercell.clashofclans",
+        "title": "Clash of Clans",
+        "categories": [
+          "strategy",
+          "casual",
+          "war",
+          "building",
+          "build_&_battle"
         ],
         "need_login_google": false,
         "status": 1
@@ -275,52 +314,12 @@
         "status": 1
       },
       {
-        "id": 1349,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.spotify.music_20261125.webp",
-        "package_name": "com.spotify.music",
-        "title": "Spotify: Music and Podcasts",
-        "categories": [
-          "apps",
-          "music_&_audio"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 3,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.HoYoverse.hkrpgoversea_20261125.webp",
-        "package_name": "com.HoYoverse.hkrpgoversea",
-        "title": "Honkai: Star Rail",
-        "categories": [
-          "anime",
-          "rpg",
-          "role_playing",
-          "turn-based_rpg",
-          "casual"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
         "id": 1390,
         "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.scatterlab.messenger_20261125.webp",
         "package_name": "com.scatterlab.messenger",
         "title": "zeta: AI Chat, Story, Play",
         "categories": [
           "apps"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1317,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/jp.konami.prospia_20261125.webp",
-        "package_name": "jp.konami.prospia",
-        "title": "プロ野球スピリッツA",
-        "categories": [
-          "sports&racing",
-          "sports",
-          "baseball"
         ],
         "need_login_google": false,
         "status": 1
@@ -333,22 +332,40 @@
         "categories": [
           "action",
           "shooter",
+          "battle_royale",
           "tactical_shooter"
         ],
         "need_login_google": false,
         "status": 1
       },
       {
-        "id": 1316,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.robtopx.geometryjumplite_20261125.webp",
-        "package_name": "com.robtopx.geometryjumplite",
-        "title": "Geometry Dash Lite",
+        "id": 1304,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.tocaboca.tocalifeworld_20261125.webp",
+        "package_name": "com.tocaboca.tocalifeworld",
+        "title": "Toca Boca World",
         "categories": [
-          "action",
+          "simulation",
           "casual",
-          "platformer",
-          "runner",
-          "arcade"
+          "building",
+          "life_simulation",
+          "dress-up",
+          "life",
+          "sandbox"
+        ],
+        "need_login_google": true,
+        "status": 1
+      },
+      {
+        "id": 1174,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/jp.pokemon.pokemontcgp_20261125.webp",
+        "package_name": "jp.pokemon.pokemontcgp",
+        "title": "Pokémon TCG Pocket",
+        "categories": [
+          "anime",
+          "strategy",
+          "casual",
+          "card",
+          "card_battler"
         ],
         "need_login_google": false,
         "status": 1
@@ -359,8 +376,10 @@
         "package_name": "com.cygames.umamusume",
         "title": "Umamusume: Pretty Derby",
         "categories": [
-          "simulation",
           "anime",
+          "simulation",
+          "strategy",
+          "sports",
           "life"
         ],
         "need_login_google": false,
@@ -380,31 +399,189 @@
         "status": 1
       },
       {
-        "id": 101,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.bandainamcoent.dblegends_ww_20261125.webp",
-        "package_name": "com.bandainamcoent.dblegends_ww",
-        "title": "DRAGON BALL LEGENDS",
+        "id": 1088,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.kurogame.wutheringwaves.global_20261125.webp",
+        "package_name": "com.kurogame.wutheringwaves.global",
+        "title": "Wuthering Waves",
         "categories": [
-          "rpg",
-          "anime",
           "action",
-          "strategy",
+          "anime",
+          "rpg",
+          "adventure",
+          "puzzle",
+          "co-op",
+          "open_world",
           "role_playing",
-          "action-strategy"
+          "action_role-playing"
         ],
         "need_login_google": false,
         "status": 1
       },
       {
-        "id": 1158,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/cloudgame-icon/icon_Rocket_League_Sideswipe.webp",
-        "package_name": "com.Psyonix.RL2D",
-        "title": "Rocket League Sideswipe",
+        "id": 1404,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/cloudgame-icon/icon_Petit_Planet.webp",
+        "package_name": "com.HoYoverse.Planet",
+        "title": "Petit Planet",
         "categories": [
+          "simulation",
+          "casual",
+          "adventure",
+          "building",
+          "life_simulation",
+          "dress-up",
+          "sandbox"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1317,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/jp.konami.prospia_20261125.webp",
+        "package_name": "jp.konami.prospia",
+        "title": "プロ野球スピリッツA",
+        "categories": [
+          "simulation",
           "sports&racing",
           "sports",
+          "baseball"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1319,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/air.com.lunime.gachalife_20261125.webp",
+        "package_name": "air.com.lunime.gachalife",
+        "title": "Gacha Life",
+        "categories": [
+          "anime",
+          "simulation",
           "casual",
-          "single_player"
+          "life_simulation",
+          "lifestyle",
+          "dress-up"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 101,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.bandainamcoent.dblegends_ww_20261125.webp",
+        "package_name": "com.bandainamcoent.dblegends_ww",
+        "title": "DRAGON BALL LEGENDS",
+        "categories": [
+          "action",
+          "anime",
+          "rpg",
+          "strategy",
+          "card",
+          "co-op",
+          "action-strategy",
+          "role_playing",
+          "fighting"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 92,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.activision.callofduty.shooter_20261125.webp",
+        "package_name": "com.activision.callofduty.shooter",
+        "title": "Call of Duty®: Mobile",
+        "categories": [
+          "action",
+          "shooter",
+          "war",
+          "battle_royale",
+          "co-op",
+          "tactical_shooter"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1279,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.aniplex.twst.en_20261125.webp",
+        "package_name": "com.aniplex.twst.en",
+        "title": "Disney Twisted-Wonderland",
+        "categories": [
+          "anime",
+          "rpg",
+          "strategy",
+          "casual",
+          "adventure",
+          "music_rhythm",
+          "turn-based_rpg",
+          "role_playing"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1428,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/cloudgame-icon/icon_Payback_3.webp",
+        "package_name": "net.apex_designs.pb3",
+        "title": "Payback 3",
+        "categories": [
+          "action",
+          "racing",
+          "shooter",
+          "adventure",
+          "driving",
+          "open_world",
+          "sandbox",
+          "arcade"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1089,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.HoYoverse.Nap_20261125.webp",
+        "package_name": "com.HoYoverse.Nap",
+        "title": "Zenless Zone Zero",
+        "categories": [
+          "action",
+          "anime",
+          "rpg",
+          "adventure",
+          "roguelike",
+          "role_playing",
+          "action_role-playing"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1329,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.Level5.YWP_20261125.webp",
+        "package_name": "com.Level5.YWP",
+        "title": "妖怪ウォッチ ぷにぷに",
+        "categories": [
+          "anime",
+          "rpg",
+          "casual",
+          "adventure",
+          "puzzle",
+          "hypercasual",
+          "match_3_adventure",
+          "match_3"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1365,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/air.com.lunime.gachalife2_20261125.webp",
+        "package_name": "air.com.lunime.gachalife2",
+        "title": "Gacha Life 2",
+        "categories": [
+          "anime",
+          "simulation",
+          "casual",
+          "life_simulation",
+          "lifestyle",
+          "dress-up"
         ],
         "need_login_google": false,
         "status": 1
@@ -423,116 +600,132 @@
         "status": 1
       },
       {
-        "id": 1089,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.HoYoverse.Nap_20261125.webp",
-        "package_name": "com.HoYoverse.Nap",
-        "title": "Zenless Zone Zero",
+        "id": 87,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.papegames.lysk.en_20261125.webp",
+        "package_name": "com.papegames.lysk.en",
+        "title": "Love and Deepspace",
         "categories": [
           "action",
           "anime",
           "rpg",
-          "role_playing",
+          "simulation",
+          "casual",
+          "romance",
+          "life_simulation",
+          "dress-up",
+          "dating",
+          "life",
           "action_role-playing"
         ],
         "need_login_google": false,
         "status": 1
       },
       {
-        "id": 1088,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.kurogame.wutheringwaves.global_20261125.webp",
-        "package_name": "com.kurogame.wutheringwaves.global",
-        "title": "Wuthering Waves",
-        "categories": [
-          "rpg",
-          "anime",
-          "action",
-          "role_playing",
-          "action_role-playing"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1351,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.openai.chatgpt_20261125.webp",
-        "package_name": "com.openai.chatgpt",
-        "title": "ChatGPT",
+        "id": 1349,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.spotify.music_20261125.webp",
+        "package_name": "com.spotify.music",
+        "title": "Spotify: Music and Podcasts",
         "categories": [
           "apps",
-          "productivity"
+          "music_&_audio"
         ],
         "need_login_google": false,
         "status": 1
       },
       {
-        "id": 1400,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.farlightgames.pgame.gp_20261125.webp",
-        "package_name": "com.farlightgames.pgame.gp",
-        "title": "Clash of Critters",
+        "id": 46,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.bluepoch.m.en.reverse1999_20261125.webp",
+        "package_name": "com.bluepoch.m.en.reverse1999",
+        "title": "Reverse: 1999",
         "categories": [
+          "anime",
+          "rpg",
           "strategy",
-          "tower_defense",
+          "adventure",
+          "card",
+          "turn-based_rpg",
+          "role_playing"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1316,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.robtopx.geometryjumplite_20261125.webp",
+        "package_name": "com.robtopx.geometryjumplite",
+        "title": "Geometry Dash Lite",
+        "categories": [
+          "action",
+          "casual",
+          "music_rhythm",
+          "arcade",
+          "runner",
+          "platformer"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1431,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/cloudgame-icon/icon_Paper_io_2.webp",
+        "package_name": "io.voodoo.paper2",
+        "title": "Paper.io 2",
+        "categories": [
+          "action",
+          "strategy",
+          "casual",
+          "io_game",
           "single_player"
         ],
         "need_login_google": false,
         "status": 1
       },
       {
-        "id": 1304,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.tocaboca.tocalifeworld_20261125.webp",
-        "package_name": "com.tocaboca.tocalifeworld",
-        "title": "Toca Boca World",
+        "id": 1398,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.x.aniimos_20261125.webp",
+        "package_name": "com.x.aniimos",
+        "title": "Aniimo",
         "categories": [
-          "simulation",
-          "life"
-        ],
-        "need_login_google": true,
-        "status": 1
-      },
-      {
-        "id": 1428,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/cloudgame-icon/icon_Payback_3.webp",
-        "package_name": "net.apex_designs.pb3",
-        "title": "Payback 3",
-        "categories": [
-          "arcade"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1279,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.aniplex.twst.en_20261125.webp",
-        "package_name": "com.aniplex.twst.en",
-        "title": "Disney Twisted-Wonderland",
-        "categories": [
-          "rpg",
-          "casual",
+          "action",
           "anime",
+          "rpg",
+          "adventure",
+          "puzzle",
+          "building",
+          "co-op",
+          "open_world",
           "role_playing",
-          "turn-based_rpg"
+          "action_role-playing"
         ],
         "need_login_google": false,
         "status": 1
       },
       {
-        "id": 1426,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/cloudgame-icon/icon_ibis_Paint_X.webp",
-        "package_name": "jp.ne.ibis.ibispaintx.app",
-        "title": "ibis Paint X",
+        "id": 50,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.tencent.ig_20261125.webp",
+        "package_name": "com.tencent.ig",
+        "title": "PUBG MOBILE",
         "categories": [
-          "apps"
+          "action",
+          "shooter",
+          "battle_royale",
+          "tactical_shooter"
         ],
         "need_login_google": false,
         "status": 1
       },
       {
-        "id": 1404,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/cloudgame-icon/icon_Petit_Planet.webp",
-        "package_name": "com.HoYoverse.Planet",
-        "title": "Petit Planet",
+        "id": 1158,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/cloudgame-icon/icon_Rocket_League_Sideswipe.webp",
+        "package_name": "com.Psyonix.RL2D",
+        "title": "Rocket League Sideswipe",
         "categories": [
-          "simulation"
+          "action",
+          "sports&racing",
+          "sports",
+          "casual",
+          "soccer",
+          "single_player"
         ],
         "need_login_google": false,
         "status": 1
@@ -551,127 +744,178 @@
         "status": 1
       },
       {
-        "id": 92,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.activision.callofduty.shooter_20261125.webp",
-        "package_name": "com.activision.callofduty.shooter",
-        "title": "Call of Duty®: Mobile",
+        "id": 73,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.levelinfinite.sgameGlobal_20261125.webp",
+        "package_name": "com.levelinfinite.sgameGlobal",
+        "title": "Honor of Kings",
         "categories": [
           "action",
-          "shooter",
-          "tactical_shooter"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 46,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.bluepoch.m.en.reverse1999_20261125.webp",
-        "package_name": "com.bluepoch.m.en.reverse1999",
-        "title": "Reverse: 1999",
-        "categories": [
-          "rpg",
-          "anime",
-          "role_playing",
-          "turn-based_rpg"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1309,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/us.kr.baseballnine_20261125.webp",
-        "package_name": "us.kr.baseballnine",
-        "title": "BASEBALL 9",
-        "categories": [
+          "strategy",
           "casual",
-          "sports&racing",
-          "sports",
-          "baseball"
+          "moba"
         ],
         "need_login_google": false,
         "status": 1
       },
       {
-        "id": 1319,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/air.com.lunime.gachalife_20261125.webp",
-        "package_name": "air.com.lunime.gachalife",
-        "title": "Gacha Life",
-        "categories": [
-          "simulation",
-          "anime",
-          "lifestyle",
-          "dress-up"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1329,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.Level5.YWP_20261125.webp",
-        "package_name": "com.Level5.YWP",
-        "title": "妖怪ウォッチ ぷにぷに",
-        "categories": [
-          "anime",
-          "casual",
-          "puzzle",
-          "match_3",
-          "match_3_adventure",
-          "hypercasual",
-          "adventure"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 87,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.papegames.lysk.en_20261125.webp",
-        "package_name": "com.papegames.lysk.en",
-        "title": "Love and Deepspace",
-        "categories": [
-          "simulation",
-          "casual",
-          "life",
-          "dating"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1239,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.proxima.dfm_20261125.webp",
-        "package_name": "com.proxima.dfm",
-        "title": "Delta Force",
+        "id": 1430,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/cloudgame-icon/icon_Supreme_Duelist.webp",
+        "package_name": "com.Neurononfire.SupremeDuelist",
+        "title": "Supreme Duelist",
         "categories": [
           "action",
-          "shooter",
-          "tactical_shooter"
+          "casual",
+          "party",
+          "fighting",
+          "single_player"
         ],
         "need_login_google": false,
         "status": 1
       },
       {
-        "id": 1427,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/cloudgame-icon/icon_Crafting_and_Building.webp",
-        "package_name": "com.mmircil.cnb2",
-        "title": "Crafting and Building",
+        "id": 98,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.gaijingames.wtm_20261125.webp",
+        "package_name": "com.gaijingames.wtm",
+        "title": "War Thunder Mobile",
+        "categories": [
+          "action",
+          "simulation",
+          "shooter",
+          "vehicle_combat",
+          "war"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 6,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.mobile.legends_20261125.webp",
+        "package_name": "com.mobile.legends",
+        "title": "Mobile Legends: Bang Bang",
+        "categories": [
+          "action",
+          "strategy",
+          "moba"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1336,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/cloudgame-icon/icon_MojoLauncher.webp",
+        "package_name": "git.artdeell.mojo",
+        "title": "MojoLauncher for Minecraft",
         "categories": [
           "simulation",
+          "adventure",
+          "tools",
+          "building",
+          "co-op",
+          "open_world",
           "sandbox",
-          "single_player",
+          "survival",
           "minecraft"
         ],
         "need_login_google": false,
         "status": 1
       },
       {
-        "id": 1395,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.chess_20261125.webp",
-        "package_name": "com.chess",
-        "title": "Chess - Play and Learn Online",
+        "id": 13,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.dreamgames.royalmatch_20261125.webp",
+        "package_name": "com.dreamgames.royalmatch",
+        "title": "Royal Match",
         "categories": [
           "casual",
-          "single_player",
-          "strategy"
+          "puzzle",
+          "match_3",
+          "match_3_adventure",
+          "adventure"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1366,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.hottagames.nte_20261125.webp",
+        "package_name": "com.hottagames.nte",
+        "title": "NTE: Neverness to Everness",
+        "categories": [
+          "action",
+          "anime",
+          "rpg",
+          "simulation",
+          "racing",
+          "adventure",
+          "driving",
+          "tycoon",
+          "life_simulation",
+          "co-op",
+          "open_world",
+          "role_playing",
+          "action_role-playing"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1370,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.pinterest_20261125.webp",
+        "package_name": "com.pinterest",
+        "title": "Pinterest",
+        "categories": [
+          "apps",
+          "lifestyle"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1426,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/cloudgame-icon/icon_ibis_Paint_X.webp",
+        "package_name": "jp.ne.ibis.ibispaintx.app",
+        "title": "ibis Paint X",
+        "categories": [
+          "apps"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1400,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.farlightgames.pgame.gp_20261125.webp",
+        "package_name": "com.farlightgames.pgame.gp",
+        "title": "Clash of Critters",
+        "categories": [
+          "strategy",
+          "casual",
+          "tower_defense",
+          "single_player"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1321,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.studio27.MelonPlayground_20261125.webp",
+        "package_name": "com.studio27.MelonPlayground",
+        "title": "Melon Sandbox",
+        "categories": [
+          "simulation",
+          "casual",
+          "building",
+          "sandbox"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1351,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.openai.chatgpt_20261125.webp",
+        "package_name": "com.openai.chatgpt",
+        "title": "ChatGPT",
+        "categories": [
+          "apps",
+          "productivity"
         ],
         "need_login_google": false,
         "status": 1
@@ -690,164 +934,52 @@
         "status": 1
       },
       {
-        "id": 1321,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.studio27.MelonPlayground_20261125.webp",
-        "package_name": "com.studio27.MelonPlayground",
-        "title": "Melon Sandbox",
+        "id": 28,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.YostarJP.BlueArchive_20261125.webp",
+        "package_name": "com.YostarJP.BlueArchive",
+        "title": "ブルーアーカイブ",
         "categories": [
-          "simulation",
-          "sandbox"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1415,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/jp.pokemon.pokemonquest_20261125.webp",
-        "package_name": "jp.pokemon.pokemonquest",
-        "title": "Pokémon Quest",
-        "categories": [
-          "role_playing",
+          "anime",
           "rpg",
-          "action-strategy",
-          "casual",
-          "single_player"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 98,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.gaijingames.wtm_20261125.webp",
-        "package_name": "com.gaijingames.wtm",
-        "title": "War Thunder Mobile",
-        "categories": [
-          "action",
-          "shooter",
-          "vehicle_combat"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 73,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.levelinfinite.sgameGlobal_20261125.webp",
-        "package_name": "com.levelinfinite.sgameGlobal",
-        "title": "Honor of Kings",
-        "categories": [
           "strategy",
-          "moba",
-          "casual"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 50,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.tencent.ig_20261125.webp",
-        "package_name": "com.tencent.ig",
-        "title": "PUBG MOBILE",
-        "categories": [
-          "action",
-          "shooter",
-          "tactical_shooter"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1307,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.dvloper.granny_20261125.webp",
-        "package_name": "com.dvloper.granny",
-        "title": "Granny",
-        "categories": [
-          "action",
-          "action-adventure",
-          "survival_horror",
           "adventure",
-          "single_player",
-          "survival"
+          "action-strategy",
+          "role_playing"
         ],
         "need_login_google": false,
         "status": 1
       },
       {
-        "id": 1370,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.pinterest_20261125.webp",
-        "package_name": "com.pinterest",
-        "title": "Pinterest",
-        "categories": [
-          "apps",
-          "lifestyle"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1418,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/cloudgame-icon/icon_Car_Parking_2.webp",
-        "package_name": "com.olzhas.carparking.multyplayer2",
-        "title": "Car Parking Multiplayer 2",
+        "id": 1427,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/cloudgame-icon/icon_Crafting_and_Building.webp",
+        "package_name": "com.mmircil.cnb2",
+        "title": "Crafting and Building",
         "categories": [
           "simulation",
-          "vehicle",
           "casual",
-          "single_player"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1298,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.kiloo.subwaysurf_20261125.webp",
-        "package_name": "com.kiloo.subwaysurf",
-        "title": "Subway Surfers",
-        "categories": [
-          "action",
-          "platformer",
-          "runner",
-          "arcade"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1336,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/cloudgame-icon/icon_MojoLauncher.webp",
-        "package_name": "git.artdeell.mojo",
-        "title": "MojoLauncher for Minecraft",
-        "categories": [
-          "simulation",
-          "tools",
+          "building",
+          "co-op",
+          "open_world",
           "sandbox",
+          "single_player",
           "minecraft"
         ],
         "need_login_google": false,
         "status": 1
       },
       {
-        "id": 6,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.mobile.legends_20261125.webp",
-        "package_name": "com.mobile.legends",
-        "title": "Mobile Legends: Bang Bang",
+        "id": 1408,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.pazugames.avatarworld_20261125.webp",
+        "package_name": "com.pazugames.avatarworld",
+        "title": "Avatar World ®",
         "categories": [
-          "strategy",
-          "moba"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1366,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.hottagames.nte_20261125.webp",
-        "package_name": "com.hottagames.nte",
-        "title": "NTE: Neverness to Everness",
-        "categories": [
-          "rpg",
-          "anime",
-          "action",
-          "role_playing",
-          "action_role-playing"
+          "simulation",
+          "casual",
+          "building",
+          "life_simulation",
+          "dress-up",
+          "sandbox",
+          "single_player"
         ],
         "need_login_google": false,
         "status": 1
@@ -858,24 +990,42 @@
         "package_name": "com.dxx.firenow",
         "title": "Survivor.io",
         "categories": [
+          "action",
           "rpg",
+          "shooter",
+          "roguelike",
           "role_playing",
-          "roguelike"
+          "survival"
         ],
         "need_login_google": false,
         "status": 1
       },
       {
-        "id": 1365,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/air.com.lunime.gachalife2_20261125.webp",
-        "package_name": "air.com.lunime.gachalife2",
-        "title": "Gacha Life 2",
+        "id": 1239,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.proxima.dfm_20261125.webp",
+        "package_name": "com.proxima.dfm",
+        "title": "Delta Force",
+        "categories": [
+          "action",
+          "strategy",
+          "shooter",
+          "war",
+          "tactical_shooter"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1309,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/us.kr.baseballnine_20261125.webp",
+        "package_name": "us.kr.baseballnine",
+        "title": "BASEBALL 9",
         "categories": [
           "simulation",
+          "sports&racing",
+          "sports",
           "casual",
-          "anime",
-          "lifestyle",
-          "dress-up"
+          "baseball"
         ],
         "need_login_google": false,
         "status": 1
@@ -888,7 +1038,564 @@
         "categories": [
           "action",
           "shooter",
+          "battle_royale",
           "tactical_shooter"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1322,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.netease.yysls_20261125.webp",
+        "package_name": "com.netease.yysls",
+        "title": "Where Winds Meet",
+        "categories": [
+          "action",
+          "rpg",
+          "adventure",
+          "puzzle",
+          "co-op",
+          "open_world",
+          "dress-up",
+          "role_playing",
+          "action_role-playing"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1369,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/air.com.lunime.gachaclub_20261125.webp",
+        "package_name": "air.com.lunime.gachaclub",
+        "title": "Gacha Club",
+        "categories": [
+          "anime",
+          "rpg",
+          "simulation",
+          "casual",
+          "life_simulation",
+          "lifestyle",
+          "dress-up"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 33,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.YoStarEN.Arknights_20261125.webp",
+        "package_name": "com.YoStarEN.Arknights",
+        "title": "Arknights",
+        "categories": [
+          "anime",
+          "rpg",
+          "strategy",
+          "roguelike",
+          "tower_defense",
+          "tactical"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1418,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/cloudgame-icon/icon_Car_Parking_2.webp",
+        "package_name": "com.olzhas.carparking.multyplayer2",
+        "title": "Car Parking Multiplayer 2",
+        "categories": [
+          "simulation",
+          "casual",
+          "racing",
+          "vehicle",
+          "driving",
+          "open_world",
+          "single_player"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1333,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.gryphline.endfield.gp_20261125.webp",
+        "package_name": "com.gryphline.endfield.gp",
+        "title": "Arknights: Endfield",
+        "categories": [
+          "action",
+          "anime",
+          "rpg",
+          "simulation",
+          "strategy",
+          "adventure",
+          "building",
+          "role_playing",
+          "action_role-playing"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1415,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/jp.pokemon.pokemonquest_20261125.webp",
+        "package_name": "jp.pokemon.pokemonquest",
+        "title": "Pokémon Quest",
+        "categories": [
+          "action",
+          "anime",
+          "rpg",
+          "strategy",
+          "casual",
+          "adventure",
+          "action-strategy",
+          "role_playing",
+          "single_player"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1354,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.pz.life.android_20261125.webp",
+        "package_name": "com.pz.life.android",
+        "title": "Highrise: Dress Up Avatar Chat",
+        "categories": [
+          "simulation",
+          "casual",
+          "building",
+          "life_simulation",
+          "dress-up",
+          "life",
+          "sandbox",
+          "social"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1424,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/cloudgame-icon/icon_maque.webp",
+        "package_name": "com.aiming.hololive.mahjong",
+        "title": "ホロライブ麻雀 -ホロじゃん-",
+        "categories": [
+          "anime",
+          "strategy",
+          "casual",
+          "board"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 41,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.proximabeta.nikke_20261125.webp",
+        "package_name": "com.proximabeta.nikke",
+        "title": "GODDESS OF VICTORY: NIKKE",
+        "categories": [
+          "action",
+          "anime",
+          "rpg",
+          "strategy",
+          "shooter",
+          "idle",
+          "role_playing",
+          "action_role-playing"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 62,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.riotgames.league.teamfighttactics_20261125.webp",
+        "package_name": "com.riotgames.league.teamfighttactics",
+        "title": "TFT: Teamfight Tactics",
+        "categories": [
+          "strategy",
+          "auto_chess"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1375,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.mojang.minecraftedu_20261125.webp",
+        "package_name": "com.mojang.minecraftedu",
+        "title": "Minecraft Education",
+        "categories": [
+          "simulation",
+          "adventure",
+          "building",
+          "co-op",
+          "open_world",
+          "sandbox",
+          "survival",
+          "minecraft"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 69,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.sega.ColorfulStage.en_20261125.webp",
+        "package_name": "com.sega.ColorfulStage.en",
+        "title": "HATSUNE MIKU: COLORFUL STAGE!",
+        "categories": [
+          "anime",
+          "casual",
+          "performance",
+          "building",
+          "music_rhythm",
+          "co-op",
+          "arcade",
+          "music"
+        ],
+        "need_login_google": true,
+        "status": 1
+      },
+      {
+        "id": 45,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/jp.konami.masterduel_20261125.webp",
+        "package_name": "jp.konami.masterduel",
+        "title": "Yu-Gi-Oh! Master Duel",
+        "categories": [
+          "anime",
+          "strategy",
+          "card",
+          "card_battler"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1242,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/cloudgame-icon/Madoka_Magica_Magia_Exedra.webp",
+        "package_name": "com.aniplex.magia.exedra.en",
+        "title": "Madoka Magica Magia Exedra",
+        "categories": [
+          "anime",
+          "rpg",
+          "strategy",
+          "adventure",
+          "turn-based_rpg",
+          "role_playing"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1352,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.bigbluebubble.singingmonsters.full_20261125.webp",
+        "package_name": "com.bigbluebubble.singingmonsters.full",
+        "title": "My Singing Monsters",
+        "categories": [
+          "simulation",
+          "casual",
+          "building",
+          "music_rhythm",
+          "breeding"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 39,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.tgc.sky.android_20261125.webp",
+        "package_name": "com.tgc.sky.android",
+        "title": "Sky: Children of the Light",
+        "categories": [
+          "rpg",
+          "casual",
+          "adventure",
+          "puzzle",
+          "co-op",
+          "open_world",
+          "dress-up",
+          "role_playing",
+          "mmorpg"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1177,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.bilibilihk.jujutsuphanparagp_20261125.webp",
+        "package_name": "com.bilibilihk.jujutsuphanparagp",
+        "title": "Jujutsu Kaisen Phantom Parade",
+        "categories": [
+          "anime",
+          "rpg",
+          "strategy",
+          "adventure",
+          "turn-based_rpg",
+          "role_playing"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1123,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.infoldgames.infinitynikkien_20261125.webp",
+        "package_name": "com.infoldgames.infinitynikkien",
+        "title": "Infinity Nikki",
+        "categories": [
+          "anime",
+          "simulation",
+          "casual",
+          "adventure",
+          "puzzle",
+          "building",
+          "life_simulation",
+          "co-op",
+          "open_world",
+          "dress-up",
+          "platformer"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1412,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.ludia.jurassicworld_20261125.webp",
+        "package_name": "com.ludia.jurassicworld",
+        "title": "Jurassic World™: The Game",
+        "categories": [
+          "rpg",
+          "simulation",
+          "strategy",
+          "tycoon",
+          "building",
+          "turn-based_rpg",
+          "management",
+          "single_player"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1307,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.dvloper.granny_20261125.webp",
+        "package_name": "com.dvloper.granny",
+        "title": "Granny",
+        "categories": [
+          "action",
+          "adventure",
+          "puzzle",
+          "survival_horror",
+          "horror",
+          "action-adventure",
+          "survival",
+          "single_player"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 36,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.gameloft.android.ANMP.GloftA9HM_20261125.webp",
+        "package_name": "com.gameloft.android.ANMP.GloftA9HM",
+        "title": "Asphalt Legends - Racing Game",
+        "categories": [
+          "action",
+          "sports&racing",
+          "racing",
+          "car_race"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 60,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/jp.pokemon.pokemonunite_20261125.webp",
+        "package_name": "jp.pokemon.pokemonunite",
+        "title": "Pokémon UNITE",
+        "categories": [
+          "action",
+          "anime",
+          "strategy",
+          "moba"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 42,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.kurogame.gplay.punishing.grayraven.en_20261125.webp",
+        "package_name": "com.kurogame.gplay.punishing.grayraven.en",
+        "title": "Punishing: Gray Raven",
+        "categories": [
+          "action",
+          "anime",
+          "rpg",
+          "adventure",
+          "roguelike",
+          "role_playing",
+          "action_role-playing"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 76,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.netease.partyglobal_20261125.webp",
+        "package_name": "com.netease.partyglobal",
+        "title": "Eggy Party: Trendy Party Game",
+        "categories": [
+          "action",
+          "simulation",
+          "casual",
+          "building",
+          "party",
+          "battle_royale",
+          "sandbox",
+          "platformer"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1379,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/jp.naver.line.android_20261125.webp",
+        "package_name": "jp.naver.line.android",
+        "title": "LINE: Calls & Messages",
+        "categories": [
+          "apps",
+          "communication"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1395,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.chess_20261125.webp",
+        "package_name": "com.chess",
+        "title": "Chess - Play and Learn Online",
+        "categories": [
+          "strategy",
+          "casual",
+          "puzzle",
+          "board",
+          "single_player"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1258,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.sega.persona5.the.phantomx.en_20261125.webp",
+        "package_name": "com.sega.persona5.the.phantomx.en",
+        "title": "P5X | Persona5: The Phantom X",
+        "categories": [
+          "action",
+          "anime",
+          "rpg",
+          "simulation",
+          "strategy",
+          "adventure",
+          "romance",
+          "life_simulation",
+          "turn-based_rpg",
+          "role_playing"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 74,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.Shooter.ModernWarships_20261125.webp",
+        "package_name": "com.Shooter.ModernWarships",
+        "title": "Modern Warships: Naval Battles",
+        "categories": [
+          "action",
+          "simulation",
+          "shooter",
+          "vehicle_combat",
+          "war"
+        ],
+        "need_login_google": true,
+        "status": 1
+      },
+      {
+        "id": 1298,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.kiloo.subwaysurf_20261125.webp",
+        "package_name": "com.kiloo.subwaysurf",
+        "title": "Subway Surfers",
+        "categories": [
+          "action",
+          "casual",
+          "arcade",
+          "runner",
+          "platformer"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1171,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.olzhas.carparking.multyplayer_20261125.webp",
+        "package_name": "com.olzhas.carparking.multyplayer",
+        "title": "Car Parking Multiplayer",
+        "categories": [
+          "simulation",
+          "casual",
+          "racing",
+          "parking_simulator",
+          "vehicle",
+          "driving",
+          "open_world"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1249,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.garena.game.df_20261125.webp",
+        "package_name": "com.garena.game.df",
+        "title": "Garena® Delta Force",
+        "categories": [
+          "action",
+          "strategy",
+          "shooter",
+          "war",
+          "tactical_shooter"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 10,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.sandboxol.blockymods_20261125.webp",
+        "package_name": "com.sandboxol.blockymods",
+        "title": "Blockman Go",
+        "categories": [
+          "action",
+          "casual",
+          "adventure",
+          "building",
+          "party",
+          "sandbox",
+          "minigames"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1401,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.linecorp.LGTMTM_20261125.webp",
+        "package_name": "com.linecorp.LGTMTM",
+        "title": "LINE：ディズニー ツムツム",
+        "categories": [
+          "puzzle",
+          "match_3",
+          "casual",
+          "single_player"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1429,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/cloudgame-icon/icon_Duolingo.webp",
+        "package_name": "com.duolingo",
+        "title": "Duolingo: Learn Languages",
+        "categories": [
+          "apps"
         ],
         "need_login_google": false,
         "status": 1
@@ -900,6 +1607,7 @@
         "title": "Plague Inc.",
         "categories": [
           "simulation",
+          "strategy",
           "casual",
           "single_player"
         ],
@@ -921,28 +1629,86 @@
         "status": 1
       },
       {
-        "id": 28,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.YostarJP.BlueArchive_20261125.webp",
-        "package_name": "com.YostarJP.BlueArchive",
-        "title": "ブルーアーカイブ",
+        "id": 1356,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.plarium.raidlegends_20261125.webp",
+        "package_name": "com.plarium.raidlegends",
+        "title": "RAID: Shadow Legends",
         "categories": [
-          "anime",
           "rpg",
           "strategy",
-          "role_playing",
-          "action-strategy"
+          "adventure",
+          "turn-based_rpg",
+          "role_playing"
         ],
         "need_login_google": false,
         "status": 1
       },
       {
-        "id": 62,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.riotgames.league.teamfighttactics_20261125.webp",
-        "package_name": "com.riotgames.league.teamfighttactics",
-        "title": "TFT: Teamfight Tactics",
+        "id": 34,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.YoStarEN.AzurLane_20261125.webp",
+        "package_name": "com.YoStarEN.AzurLane",
+        "title": "Azur Lane",
         "categories": [
+          "action",
+          "anime",
+          "rpg",
           "strategy",
-          "auto_chess"
+          "shooter",
+          "war",
+          "role_playing",
+          "tactical"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1318,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/me.funkin.fnf_20261125.webp",
+        "package_name": "me.funkin.fnf",
+        "title": "Friday Night Funkin'",
+        "categories": [
+          "casual",
+          "performance",
+          "rhythm_battle",
+          "music_rhythm",
+          "music"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1332,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.xd.xdtglobal.gp_20261125.webp",
+        "package_name": "com.xd.xdtglobal.gp",
+        "title": "Heartopia",
+        "categories": [
+          "simulation",
+          "casual",
+          "building",
+          "life_simulation",
+          "co-op",
+          "open_world",
+          "dress-up",
+          "life",
+          "sandbox",
+          "social"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1155,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.roblox.client.vnggames_20261125.webp",
+        "package_name": "com.roblox.client.vnggames",
+        "title": "Roblox VN",
+        "categories": [
+          "simulation",
+          "casual",
+          "adventure",
+          "building",
+          "party",
+          "sandbox",
+          "minecraft"
         ],
         "need_login_google": false,
         "status": 1
@@ -961,108 +1727,96 @@
         "status": 1
       },
       {
-        "id": 1333,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.gryphline.endfield.gp_20261125.webp",
-        "package_name": "com.gryphline.endfield.gp",
-        "title": "Arknights: Endfield",
+        "id": 57,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/cloudgame-icon/icon_ark_survival_evolved.webp",
+        "package_name": "com.studiowildcard.wardrumstudios.ark",
+        "title": "ARK: Survival Evolved",
         "categories": [
           "action",
           "rpg",
-          "anime",
-          "role_playing",
-          "action_role-playing"
+          "simulation",
+          "adventure",
+          "building",
+          "co-op",
+          "open_world",
+          "sandbox",
+          "survival"
         ],
         "need_login_google": false,
         "status": 1
       },
       {
-        "id": 1318,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/me.funkin.fnf_20261125.webp",
-        "package_name": "me.funkin.fnf",
-        "title": "Friday Night Funkin'",
+        "id": 1377,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.whatsapp_20261125.webp",
+        "package_name": "com.whatsapp",
+        "title": "WhatsApp",
+        "categories": [
+          "apps",
+          "communication"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 48,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.netease.idv.googleplay_20261125.webp",
+        "package_name": "com.netease.idv.googleplay",
+        "title": "Identity V",
+        "categories": [
+          "action",
+          "strategy",
+          "horror",
+          "asymmetrical_battle_arena",
+          "survival"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1413,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.matteljv.uno_20261125.webp",
+        "package_name": "com.matteljv.uno",
+        "title": "UNO!™",
         "categories": [
           "casual",
-          "music",
-          "performance",
-          "rhythm_battle"
+          "card",
+          "party",
+          "board"
         ],
         "need_login_google": false,
         "status": 1
       },
       {
-        "id": 1412,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.ludia.jurassicworld_20261125.webp",
-        "package_name": "com.ludia.jurassicworld",
-        "title": "Jurassic World™: The Game",
+        "id": 79,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.aniplex.fategrandorder.en_20261125.webp",
+        "package_name": "com.aniplex.fategrandorder.en",
+        "title": "Fate/Grand Order (English)",
         "categories": [
-          "simulation",
-          "management",
-          "single_player"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1302,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.ea.game.pvzfree_row_20261125.webp",
-        "package_name": "com.ea.game.pvzfree_row",
-        "title": "Plants vs. Zombies™",
-        "categories": [
-          "strategy",
-          "tower_defense"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 42,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.kurogame.gplay.punishing.grayraven.en_20261125.webp",
-        "package_name": "com.kurogame.gplay.punishing.grayraven.en",
-        "title": "Punishing: Gray Raven",
-        "categories": [
-          "action",
-          "rpg",
           "anime",
-          "role_playing",
-          "action_role-playing"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1398,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.x.aniimos_20261125.webp",
-        "package_name": "com.x.aniimos",
-        "title": "Aniimo",
-        "categories": [
           "rpg",
+          "strategy",
+          "adventure",
+          "card",
+          "turn-based_rpg",
           "role_playing"
         ],
         "need_login_google": false,
         "status": 1
       },
       {
-        "id": 13,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.dreamgames.royalmatch_20261125.webp",
-        "package_name": "com.dreamgames.royalmatch",
-        "title": "Royal Match",
+        "id": 1383,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.aniplex.fategrandorder_20261125.webp",
+        "package_name": "com.aniplex.fategrandorder",
+        "title": "Fate/Grand Order",
         "categories": [
-          "casual",
-          "puzzle",
-          "match_3",
-          "match_3_adventure",
-          "adventure"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1424,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/cloudgame-icon/icon_maque.webp",
-        "package_name": "com.aiming.hololive.mahjong",
-        "title": "ホロライブ麻雀 -ホロじゃん-",
-        "categories": [
-          "board"
+          "anime",
+          "rpg",
+          "strategy",
+          "adventure",
+          "card",
+          "turn-based_rpg",
+          "role_playing",
+          "single_player"
         ],
         "need_login_google": false,
         "status": 1
@@ -1074,225 +1828,63 @@
         "title": "WorldBox - Sandbox God Sim",
         "categories": [
           "simulation",
-          "casual",
           "strategy",
+          "casual",
+          "war",
+          "building",
           "sandbox"
         ],
         "need_login_google": false,
         "status": 1
       },
       {
-        "id": 41,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.proximabeta.nikke_20261125.webp",
-        "package_name": "com.proximabeta.nikke",
-        "title": "GODDESS OF VICTORY: NIKKE",
+        "id": 1409,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.garena.game.mho_20261125.webp",
+        "package_name": "com.garena.game.mho",
+        "title": "Monster Hunter Outlanders",
         "categories": [
           "action",
           "rpg",
-          "anime",
+          "adventure",
+          "co-op",
+          "open_world",
           "role_playing",
+          "survival",
           "action_role-playing"
         ],
         "need_login_google": false,
         "status": 1
       },
       {
-        "id": 1369,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/air.com.lunime.gachaclub_20261125.webp",
-        "package_name": "air.com.lunime.gachaclub",
-        "title": "Gacha Club",
+        "id": 1255,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/cloudgame-icon/icon_Pokemon_Masters_EX.webp",
+        "package_name": "com.dena.a12026418",
+        "title": "Pokémon Masters EX",
         "categories": [
           "anime",
-          "simulation",
-          "casual",
-          "lifestyle",
-          "dress-up"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 39,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.tgc.sky.android_20261125.webp",
-        "package_name": "com.tgc.sky.android",
-        "title": "Sky: Children of the Light",
-        "categories": [
           "rpg",
-          "casual",
-          "role_playing",
-          "mmorpg"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 36,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.gameloft.android.ANMP.GloftA9HM_20261125.webp",
-        "package_name": "com.gameloft.android.ANMP.GloftA9HM",
-        "title": "Asphalt Legends - Racing Game",
-        "categories": [
-          "sports&racing",
-          "racing",
-          "car_race"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1375,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.mojang.minecraftedu_20261125.webp",
-        "package_name": "com.mojang.minecraftedu",
-        "title": "Minecraft Education",
-        "categories": [
-          "simulation",
-          "sandbox",
-          "minecraft"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1242,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/cloudgame-icon/Madoka_Magica_Magia_Exedra.webp",
-        "package_name": "com.aniplex.magia.exedra.en",
-        "title": "Madoka Magica Magia Exedra",
-        "categories": [
-          "rpg",
-          "anime",
-          "role_playing",
-          "turn-based_rpg"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 60,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/jp.pokemon.pokemonunite_20261125.webp",
-        "package_name": "jp.pokemon.pokemonunite",
-        "title": "Pokémon UNITE",
-        "categories": [
           "strategy",
-          "anime",
-          "moba"
+          "adventure",
+          "turn-based_rpg",
+          "role_playing"
         ],
         "need_login_google": false,
         "status": 1
       },
       {
-        "id": 1094,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.ubisoft.rainbowsixmobile.r6.fps.pvp.shooter_20261125.webp",
-        "package_name": "com.ubisoft.rainbowsixmobile.r6.fps.pvp.shooter",
-        "title": "Rainbow Six Mobile",
+        "id": 1410,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.tencent.mhadv_20261125.webp",
+        "package_name": "com.tencent.mhadv",
+        "title": "Monster Hunter Outlanders",
         "categories": [
           "action",
-          "shooter",
-          "tactical_shooter"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 33,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.YoStarEN.Arknights_20261125.webp",
-        "package_name": "com.YoStarEN.Arknights",
-        "title": "Arknights",
-        "categories": [
-          "strategy",
-          "anime",
-          "tower_defense",
-          "tactical"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1352,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.bigbluebubble.singingmonsters.full_20261125.webp",
-        "package_name": "com.bigbluebubble.singingmonsters.full",
-        "title": "My Singing Monsters",
-        "categories": [
-          "simulation",
-          "breeding",
-          "casual"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1413,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.matteljv.uno_20261125.webp",
-        "package_name": "com.matteljv.uno",
-        "title": "UNO!™",
-        "categories": [
-          "card",
-          "casual"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1322,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.netease.yysls_20261125.webp",
-        "package_name": "com.netease.yysls",
-        "title": "Where Winds Meet",
-        "categories": [
           "rpg",
-          "action",
+          "adventure",
+          "co-op",
+          "open_world",
           "role_playing",
+          "survival",
           "action_role-playing"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1123,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.infoldgames.infinitynikkien_20261125.webp",
-        "package_name": "com.infoldgames.infinitynikkien",
-        "title": "Infinity Nikki",
-        "categories": [
-          "casual",
-          "adventure"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1408,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.pazugames.avatarworld_20261125.webp",
-        "package_name": "com.pazugames.avatarworld",
-        "title": "Avatar World ®",
-        "categories": [
-          "simulation",
-          "casual",
-          "single_player"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1171,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.olzhas.carparking.multyplayer_20261125.webp",
-        "package_name": "com.olzhas.carparking.multyplayer",
-        "title": "Car Parking Multiplayer",
-        "categories": [
-          "simulation",
-          "casual",
-          "vehicle",
-          "parking_simulator"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1310,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.newstargames.retrobowl_20261125.webp",
-        "package_name": "com.newstargames.retrobowl",
-        "title": "Retro Bowl",
-        "categories": [
-          "casual",
-          "sports&racing",
-          "sports",
-          "american_football"
         ],
         "need_login_google": false,
         "status": 1
@@ -1324,53 +1916,111 @@
         "status": 1
       },
       {
-        "id": 1377,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.whatsapp_20261125.webp",
-        "package_name": "com.whatsapp",
-        "title": "WhatsApp",
-        "categories": [
-          "apps",
-          "communication"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 45,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/jp.konami.masterduel_20261125.webp",
-        "package_name": "jp.konami.masterduel",
-        "title": "Yu-Gi-Oh! Master Duel",
-        "categories": [
-          "strategy",
-          "card",
-          "card_battler"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 69,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.sega.ColorfulStage.en_20261125.webp",
-        "package_name": "com.sega.ColorfulStage.en",
-        "title": "HATSUNE MIKU: COLORFUL STAGE!",
+        "id": 1301,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.smilegate.chaoszero.stove.google_20261125.webp",
+        "package_name": "com.smilegate.chaoszero.stove.google",
+        "title": "Chaos Zero Nightmare",
         "categories": [
           "anime",
-          "music",
-          "performance",
-          "arcade"
+          "rpg",
+          "strategy",
+          "adventure",
+          "card",
+          "roguelike",
+          "horror",
+          "turn-based_rpg",
+          "role_playing"
         ],
         "need_login_google": true,
         "status": 1
       },
       {
-        "id": 1356,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.plarium.raidlegends_20261125.webp",
-        "package_name": "com.plarium.raidlegends",
-        "title": "RAID: Shadow Legends",
+        "id": 1157,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/cloudgame-icon/icon_Fall_Guys.jpg",
+        "package_name": "com.Mediatonic.FallGuys_client",
+        "title": "Fall Guys",
         "categories": [
+          "action",
+          "casual",
+          "party",
+          "battle_royale",
+          "platformer"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1397,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.pixonic.wwr_20261125.webp",
+        "package_name": "com.pixonic.wwr",
+        "title": "War Robots Multiplayer Battles",
+        "categories": [
+          "action",
+          "shooter",
+          "vehicle_combat",
+          "war"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1384,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.bandainamcoent.idolmaster_gakuen_20261125.webp",
+        "package_name": "com.bandainamcoent.idolmaster_gakuen",
+        "title": "学園アイドルマスター",
+        "categories": [
+          "anime",
+          "simulation",
+          "strategy",
+          "card"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1327,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/jp.co.mixi.monsterstrike_20261125.webp",
+        "package_name": "jp.co.mixi.monsterstrike",
+        "title": "モンスターストライク",
+        "categories": [
+          "action",
+          "anime",
           "rpg",
-          "role_playing",
-          "turn-based_rpg"
+          "puzzle",
+          "puzzle_role-playing",
+          "physics-puzzle_rpg",
+          "co-op",
+          "turn-based_rpg",
+          "role_playing"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 44,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.riotgames.league.wildrift_20261125.webp",
+        "package_name": "com.riotgames.league.wildrift",
+        "title": "League of Legends: Wild Rift",
+        "categories": [
+          "action",
+          "strategy",
+          "moba"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 30,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.nexon.bluearchive_20261125.webp",
+        "package_name": "com.nexon.bluearchive",
+        "title": "Blue Archive-Free Fest Choice",
+        "categories": [
+          "anime",
+          "rpg",
+          "strategy",
+          "adventure",
+          "action-strategy",
+          "role_playing"
         ],
         "need_login_google": false,
         "status": 1
@@ -1383,32 +2033,9 @@
         "categories": [
           "action",
           "casual",
+          "party",
+          "battle_royale",
           "platformer"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 57,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/cloudgame-icon/icon_ark_survival_evolved.webp",
-        "package_name": "com.studiowildcard.wardrumstudios.ark",
-        "title": "ARK: Survival Evolved",
-        "categories": [
-          "simulation",
-          "adventure",
-          "survival",
-          "sandbox"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1157,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/cloudgame-icon/icon_Fall_Guys.jpg",
-        "package_name": "com.Mediatonic.FallGuys_client",
-        "title": "Fall Guys",
-        "categories": [
-          "casual"
         ],
         "need_login_google": false,
         "status": 1
@@ -1422,63 +2049,55 @@
           "rpg",
           "strategy",
           "casual",
-          "role_playing",
-          "action-strategy"
+          "adventure",
+          "idle",
+          "open_world",
+          "action-strategy",
+          "role_playing"
         ],
         "need_login_google": false,
         "status": 1
       },
       {
-        "id": 79,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.aniplex.fategrandorder.en_20261125.webp",
-        "package_name": "com.aniplex.fategrandorder.en",
-        "title": "Fate/Grand Order (English)",
+        "id": 61,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.netease.newspike_20261125.webp",
+        "package_name": "com.netease.newspike",
+        "title": "Blood Strike x DJ SNAKE",
         "categories": [
-          "anime",
-          "rpg",
-          "role_playing",
-          "turn-based_rpg"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1258,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.sega.persona5.the.phantomx.en_20261125.webp",
-        "package_name": "com.sega.persona5.the.phantomx.en",
-        "title": "P5X | Persona5: The Phantom X",
-        "categories": [
-          "rpg",
-          "anime",
           "action",
-          "role_playing",
-          "turn-based_rpg"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1384,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.bandainamcoent.idolmaster_gakuen_20261125.webp",
-        "package_name": "com.bandainamcoent.idolmaster_gakuen",
-        "title": "学園アイドルマスター",
-        "categories": [
-          "anime",
-          "simulation"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1155,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.roblox.client.vnggames_20261125.webp",
-        "package_name": "com.roblox.client.vnggames",
-        "title": "Roblox VN",
-        "categories": [
-          "simulation",
           "casual",
-          "minecraft",
-          "sandbox"
+          "shooter",
+          "battle_royale",
+          "tactical_shooter"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1391,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.netease.ko_20261125.webp",
+        "package_name": "com.netease.ko",
+        "title": "Knives Out",
+        "categories": [
+          "action",
+          "casual",
+          "shooter",
+          "battle_royale",
+          "tactical_shooter"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1094,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.ubisoft.rainbowsixmobile.r6.fps.pvp.shooter_20261125.webp",
+        "package_name": "com.ubisoft.rainbowsixmobile.r6.fps.pvp.shooter",
+        "title": "Rainbow Six Mobile",
+        "categories": [
+          "action",
+          "strategy",
+          "shooter",
+          "tactical_shooter"
         ],
         "need_login_google": false,
         "status": 1
@@ -1495,105 +2114,35 @@
         "status": 1
       },
       {
-        "id": 1177,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.bilibilihk.jujutsuphanparagp_20261125.webp",
-        "package_name": "com.bilibilihk.jujutsuphanparagp",
-        "title": "Jujutsu Kaisen Phantom Parade",
-        "categories": [
-          "rpg",
-          "anime",
-          "role_playing"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 74,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.Shooter.ModernWarships_20261125.webp",
-        "package_name": "com.Shooter.ModernWarships",
-        "title": "Modern Warships: Naval Battles",
-        "categories": [
-          "action",
-          "shooter",
-          "vehicle_combat"
-        ],
-        "need_login_google": true,
-        "status": 1
-      },
-      {
-        "id": 1379,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/jp.naver.line.android_20261125.webp",
-        "package_name": "jp.naver.line.android",
-        "title": "LINE: Calls & Messages",
-        "categories": [
-          "apps",
-          "communication"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1354,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.pz.life.android_20261125.webp",
-        "package_name": "com.pz.life.android",
-        "title": "Highrise: Dress Up Avatar Chat",
-        "categories": [
-          "simulation",
-          "life",
-          "social"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
         "id": 1421,
         "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/cloudgame-icon/icon_Sonic_Rumble_Party.webp",
         "package_name": "com.sega.sonicrumble",
         "title": "Sonic Rumble Party",
         "categories": [
           "action",
-          "platformer",
           "casual",
+          "party",
+          "battle_royale",
+          "platformer",
           "single_player"
         ],
         "need_login_google": false,
         "status": 1
       },
       {
-        "id": 44,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.riotgames.league.wildrift_20261125.webp",
-        "package_name": "com.riotgames.league.wildrift",
-        "title": "League of Legends: Wild Rift",
+        "id": 1111,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.miHoYo.bh3global_20261125.webp",
+        "package_name": "com.miHoYo.bh3global",
+        "title": "Honkai Impact 3rd",
         "categories": [
-          "strategy",
-          "moba"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1245,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.netease.dfjssea_20261125.webp",
-        "package_name": "com.netease.dfjssea",
-        "title": "Racing Master",
-        "categories": [
-          "sports&racing",
-          "racing",
-          "car_race"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1345,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.supercell.hayday_20261125.webp",
-        "package_name": "com.supercell.hayday",
-        "title": "Hay Day",
-        "categories": [
+          "action",
+          "anime",
+          "rpg",
           "casual",
-          "simulation",
-          "management",
-          "farming"
+          "adventure",
+          "roguelike",
+          "role_playing",
+          "action_role-playing"
         ],
         "need_login_google": false,
         "status": 1
@@ -1605,212 +2154,14 @@
         "title": "Zalith Launcher 2 for Minecraft",
         "categories": [
           "simulation",
+          "adventure",
           "tools",
+          "building",
+          "co-op",
+          "open_world",
           "sandbox",
+          "survival",
           "minecraft"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 34,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.YoStarEN.AzurLane_20261125.webp",
-        "package_name": "com.YoStarEN.AzurLane",
-        "title": "Azur Lane",
-        "categories": [
-          "rpg",
-          "anime",
-          "role_playing",
-          "tactical"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1314,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.ea.game.pvz2_row_20261125.webp",
-        "package_name": "com.ea.game.pvz2_row",
-        "title": "Plants vs Zombies™ 2",
-        "categories": [
-          "strategy",
-          "tower_defense",
-          "casual"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 76,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.netease.partyglobal_20261125.webp",
-        "package_name": "com.netease.partyglobal",
-        "title": "Eggy Party: Trendy Party Game",
-        "categories": [
-          "simulation",
-          "casual",
-          "sandbox"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1386,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/game.qualiarts.hololive.dreams.com_20261125.webp",
-        "package_name": "game.qualiarts.hololive.dreams.com",
-        "title": "hololive Dreams",
-        "categories": [
-          "music",
-          "performance"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1255,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/cloudgame-icon/icon_Pokemon_Masters_EX.webp",
-        "package_name": "com.dena.a12026418",
-        "title": "Pokémon Masters EX",
-        "categories": [
-          "rpg",
-          "anime",
-          "role_playing",
-          "turn-based_rpg"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 10,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.sandboxol.blockymods_20261125.webp",
-        "package_name": "com.sandboxol.blockymods",
-        "title": "Blockman Go",
-        "categories": [
-          "casual",
-          "minigames"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1397,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.pixonic.wwr_20261125.webp",
-        "package_name": "com.pixonic.wwr",
-        "title": "War Robots Multiplayer Battles",
-        "categories": [
-          "action",
-          "shooter",
-          "vehicle_combat"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1327,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/jp.co.mixi.monsterstrike_20261125.webp",
-        "package_name": "jp.co.mixi.monsterstrike",
-        "title": "モンスターストライク",
-        "categories": [
-          "rpg",
-          "anime",
-          "role_playing",
-          "puzzle_role-playing",
-          "physics-puzzle_rpg"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1409,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.garena.game.mho_20261125.webp",
-        "package_name": "com.garena.game.mho",
-        "title": "Monster Hunter Outlanders",
-        "categories": [
-          "action",
-          "rpg",
-          "action_role-playing",
-          "role_playing"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1353,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.studiobside.starMain_20261125.webp",
-        "package_name": "com.studiobside.starMain",
-        "title": "StarSavior",
-        "categories": [
-          "anime",
-          "rpg",
-          "role_playing",
-          "turn-based_rpg"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1410,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.tencent.mhadv_20261125.webp",
-        "package_name": "com.tencent.mhadv",
-        "title": "Monster Hunter Outlanders",
-        "categories": [
-          "rpg",
-          "action",
-          "action_role-playing",
-          "role_playing"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1126,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.carxtech.carxdr2_20261125.webp",
-        "package_name": "com.carxtech.carxdr2",
-        "title": "CarX Drift Racing 2",
-        "categories": [
-          "sports&racing",
-          "racing"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1301,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.smilegate.chaoszero.stove.google_20261125.webp",
-        "package_name": "com.smilegate.chaoszero.stove.google",
-        "title": "Chaos Zero Nightmare",
-        "categories": [
-          "rpg",
-          "anime",
-          "role_playing",
-          "turn-based_rpg"
-        ],
-        "need_login_google": true,
-        "status": 1
-      },
-      {
-        "id": 1348,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.sybogames.subway.surfers.game_20261125.webp",
-        "package_name": "com.sybogames.subway.surfers.game",
-        "title": "Subway Surfers City",
-        "categories": [
-          "action",
-          "platformer",
-          "runner",
-          "arcade"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1290,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.archosaur.seareal.yslzm.gp_20261125.webp",
-        "package_name": "com.archosaur.seareal.yslzm.gp",
-        "title": "Life Makeover",
-        "categories": [
-          "simulation",
-          "casual",
-          "anime",
-          "lifestyle",
-          "dress-up"
         ],
         "need_login_google": false,
         "status": 1
@@ -1830,99 +2181,35 @@
         "status": 1
       },
       {
-        "id": 1296,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.bilibili.trickcal_20261125.webp",
-        "package_name": "com.bilibili.trickcal",
-        "title": "Trickcal:Chibi Go",
+        "id": 1353,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.studiobside.starMain_20261125.webp",
+        "package_name": "com.studiobside.starMain",
+        "title": "StarSavior",
         "categories": [
-          "rpg",
           "anime",
+          "rpg",
+          "simulation",
+          "strategy",
+          "adventure",
+          "turn-based_rpg",
           "role_playing"
         ],
         "need_login_google": false,
         "status": 1
       },
       {
-        "id": 48,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.netease.idv.googleplay_20261125.webp",
-        "package_name": "com.netease.idv.googleplay",
-        "title": "Identity V",
+        "id": 1355,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.netmarble.nanaori_20261125.webp",
+        "package_name": "com.netmarble.nanaori",
+        "title": "The Seven Deadly Sins: Origin",
         "categories": [
-          "strategy",
-          "asymmetrical_battle_arena"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1300,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.bandainamcoent.dblegends_jp_20261125.webp",
-        "package_name": "com.bandainamcoent.dblegends_jp",
-        "title": "ドラゴンボール レジェンズ",
-        "categories": [
-          "rpg",
-          "anime",
-          "strategy",
           "action",
-          "fighting"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 83,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.netmarble.nanagb_20261125.webp",
-        "package_name": "com.netmarble.nanagb",
-        "title": "The Seven Deadly Sins",
-        "categories": [
           "anime",
           "rpg",
-          "role_playing",
-          "turn-based_rpg",
-          "casual"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1411,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.dvloper.grannychaptertwo_20261125.webp",
-        "package_name": "com.dvloper.grannychaptertwo",
-        "title": "Granny: Chapter Two",
-        "categories": [
-          "action",
-          "action-adventure",
-          "single_player",
-          "survival_horror",
-          "survival",
-          "adventure"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 64,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.proximabeta.mf.uamo_20261125.webp",
-        "package_name": "com.proximabeta.mf.uamo",
-        "title": "Arena Breakout: Realistic FPS",
-        "categories": [
-          "action",
-          "shooter",
-          "tactical_shooter",
-          "casual"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 129,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.netmarble.sololv_20261125.webp",
-        "package_name": "com.netmarble.sololv",
-        "title": "Solo Leveling:Arise",
-        "categories": [
-          "rpg",
-          "action",
-          "anime",
+          "adventure",
+          "puzzle",
+          "co-op",
+          "open_world",
           "role_playing",
           "action_role-playing"
         ],
@@ -1930,328 +2217,14 @@
         "status": 1
       },
       {
-        "id": 1197,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.Sunborn.SnqxExilium.Glo_20261125.webp",
-        "package_name": "com.Sunborn.SnqxExilium.Glo",
-        "title": "GIRLS' FRONTLINE 2: EXILIUM",
-        "categories": [
-          "rpg",
-          "anime",
-          "role_playing",
-          "tactical"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1357,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.devsisters.cos_20261125.webp",
-        "package_name": "com.devsisters.cos",
-        "title": "CookieRun: OvenSmash",
-        "categories": [
-          "action",
-          "strategy"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1111,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.miHoYo.bh3global_20261125.webp",
-        "package_name": "com.miHoYo.bh3global",
-        "title": "Honkai Impact 3rd",
-        "categories": [
-          "action",
-          "anime",
-          "rpg",
-          "role_playing",
-          "action_role-playing",
-          "casual"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1269,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.xd.etheria.gp.glb_20261125.webp",
-        "package_name": "com.xd.etheria.gp.glb",
-        "title": "Etheria: Restart",
-        "categories": [
-          "rpg",
-          "anime",
-          "role_playing",
-          "turn-based_rpg"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1376,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.pikpok.hrc.play_20261125.webp",
-        "package_name": "com.pikpok.hrc.play",
-        "title": "Rival Stars Horse Racing",
-        "categories": [
-          "sports&racing",
-          "casual",
-          "sports",
-          "racing"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1417,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/cloudgame-icon/icon_Azurpromilia.webp",
-        "package_name": "com.Yostar.AzurpromiliaJP",
-        "title": "アズールプロミリア",
-        "categories": [
-          "rpg",
-          "role_playing"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 30,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.nexon.bluearchive_20261125.webp",
-        "package_name": "com.nexon.bluearchive",
-        "title": "Blue Archive-Free Fest Choice",
-        "categories": [
-          "anime",
-          "rpg",
-          "strategy",
-          "role_playing",
-          "action-strategy"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1289,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.netease.harrypotter.na_20261125.webp",
-        "package_name": "com.netease.harrypotter.na",
-        "title": "Harry Potter: Magic Awakened™",
-        "categories": [
-          "rpg",
-          "strategy",
-          "role_playing",
-          "action-strategy",
-          "casual"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1385,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.devsisters.cc_20261125.webp",
-        "package_name": "com.devsisters.cc",
-        "title": "CookieRun: Crumble - Idle RPG",
-        "categories": [
-          "role_playing",
-          "rpg"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1350,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/jp.boi.mementomori.android_20261125.webp",
-        "package_name": "jp.boi.mementomori.android",
-        "title": "MementoMori: AFKRPG",
-        "categories": [
-          "rpg",
-          "anime",
-          "role_playing",
-          "idle_rpg"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1278,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.wemadeconnect.aos.lostdgl_20261125.webp",
-        "package_name": "com.wemadeconnect.aos.lostdgl",
-        "title": "Lost Sword",
-        "categories": [
-          "rpg",
-          "anime",
-          "role_playing",
-          "idle_rpg"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1180,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.dgames.g65002005.google_20261125.webp",
-        "package_name": "com.dgames.g65002005.google",
-        "title": "CAPTAIN TSUBASA: ACE",
-        "categories": [
-          "sports&racing",
-          "anime",
-          "sports",
-          "casual",
-          "soccer"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 78,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.je.supersus_20261125.webp",
-        "package_name": "com.je.supersus",
-        "title": "Super Sus",
+        "id": 1314,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.ea.game.pvz2_row_20261125.webp",
+        "package_name": "com.ea.game.pvz2_row",
+        "title": "Plants vs Zombies™ 2",
         "categories": [
           "strategy",
-          "asymmetrical_battle_arena"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1382,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.blizzard.wtcg.hearthstone_20261125.webp",
-        "package_name": "com.blizzard.wtcg.hearthstone",
-        "title": "Hearthstone",
-        "categories": [
-          "card",
-          "card_battler",
-          "single_player",
-          "strategy"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1251,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.h73.jhqyna_20261125.webp",
-        "package_name": "com.h73.jhqyna",
-        "title": "Once Human",
-        "categories": [
-          "action",
-          "action-adventure",
-          "survival",
-          "adventure"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1249,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.garena.game.df_20261125.webp",
-        "package_name": "com.garena.game.df",
-        "title": "Garena® Delta Force",
-        "categories": [
-          "action",
-          "shooter",
-          "tactical_shooter"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1178,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.Shooter.ModernWarfront_20261125.webp",
-        "package_name": "com.Shooter.ModernWarfront",
-        "title": "MWT: Tank Battles",
-        "categories": [
-          "action",
-          "shooter",
-          "vehicle_combat"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 61,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.netease.newspike_20261125.webp",
-        "package_name": "com.netease.newspike",
-        "title": "Blood Strike x DJ SNAKE",
-        "categories": [
-          "action",
-          "shooter",
-          "tactical_shooter",
+          "tower_defense",
           "casual"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1332,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.xd.xdtglobal.gp_20261125.webp",
-        "package_name": "com.xd.xdtglobal.gp",
-        "title": "Heartopia",
-        "categories": [
-          "simulation",
-          "life",
-          "social"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1238,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.VS.SteelAndFlesh2_20261125.webp",
-        "package_name": "com.VS.SteelAndFlesh2",
-        "title": "Steel And Flesh 2",
-        "categories": [
-          "strategy"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1383,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.aniplex.fategrandorder_20261125.webp",
-        "package_name": "com.aniplex.fategrandorder",
-        "title": "Fate/Grand Order",
-        "categories": [
-          "rpg",
-          "role_playing",
-          "turn-based_rpg",
-          "single_player",
-          "anime"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1346,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/io.supercent.linkedcubic_20261125.webp",
-        "package_name": "io.supercent.linkedcubic",
-        "title": "Snake Clash!",
-        "categories": [
-          "casual",
-          "action",
-          "io_game"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1237,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.smilegate.outerplane.stove.google_20261125.webp",
-        "package_name": "com.smilegate.outerplane.stove.google",
-        "title": "OUTERPLANE - Strategy Anime",
-        "categories": [
-          "rpg",
-          "casual",
-          "anime",
-          "role_playing",
-          "turn-based_rpg"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1407,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/jp.co.takaratomy.duelmastersplays_20261125.webp",
-        "package_name": "jp.co.takaratomy.duelmastersplays",
-        "title": "デュエル・マスターズ プレイス",
-        "categories": [
-          "card",
-          "card_battler",
-          "anime"
         ],
         "need_login_google": false,
         "status": 1
@@ -2262,78 +2235,10 @@
         "package_name": "com.netmarble.mherosgb",
         "title": "MARVEL Future Fight",
         "categories": [
-          "rpg",
           "action",
-          "role_playing",
-          "action_role-playing"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1419,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/cloudgame-icon/icon_Grow_Castle.webp",
-        "package_name": "com.raongames.growcastle",
-        "title": "Grow Castle - Tower Defense",
-        "categories": [
-          "strategy",
-          "tower_defense",
-          "casual",
-          "single_player"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1401,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.linecorp.LGTMTM_20261125.webp",
-        "package_name": "com.linecorp.LGTMTM",
-        "title": "LINE：ディズニー ツムツム",
-        "categories": [
-          "puzzle",
-          "match_3",
-          "casual",
-          "single_player"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1360,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.ludia.tmnt_20261125.webp",
-        "package_name": "com.ludia.tmnt",
-        "title": "Ninja Turtles: Legends",
-        "categories": [
           "rpg",
-          "role_playing",
-          "turn-based_rpg"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 89,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.chillyroom.soulknightprequel_20261125.webp",
-        "package_name": "com.chillyroom.soulknightprequel",
-        "title": "Soul Knight Prequel",
-        "categories": [
-          "rpg",
-          "action",
-          "role_playing",
-          "action_role-playing"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1364,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.netmarble.monster2_20261125.webp",
-        "package_name": "com.netmarble.monster2",
-        "title": "MONGIL: STAR DIVE",
-        "categories": [
-          "rpg",
-          "action",
-          "anime",
+          "adventure",
+          "co-op",
           "role_playing",
           "action_role-playing"
         ],
@@ -2354,14 +2259,689 @@
         "status": 1
       },
       {
-        "id": 12,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.ChillyRoom.DungeonShooter_20261125.webp",
-        "package_name": "com.ChillyRoom.DungeonShooter",
-        "title": "Soul Knight",
+        "id": 1411,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.dvloper.grannychaptertwo_20261125.webp",
+        "package_name": "com.dvloper.grannychaptertwo",
+        "title": "Granny: Chapter Two",
+        "categories": [
+          "action",
+          "adventure",
+          "puzzle",
+          "survival_horror",
+          "horror",
+          "action-adventure",
+          "survival",
+          "single_player"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1407,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/jp.co.takaratomy.duelmastersplays_20261125.webp",
+        "package_name": "jp.co.takaratomy.duelmastersplays",
+        "title": "デュエル・マスターズ プレイス",
+        "categories": [
+          "anime",
+          "strategy",
+          "card",
+          "card_battler"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1345,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.supercell.hayday_20261125.webp",
+        "package_name": "com.supercell.hayday",
+        "title": "Hay Day",
+        "categories": [
+          "simulation",
+          "casual",
+          "tycoon",
+          "building",
+          "life_simulation",
+          "farming",
+          "management"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1387,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/game.qualiarts.hololive.dreams.jp_20261125.webp",
+        "package_name": "game.qualiarts.hololive.dreams.jp",
+        "title": "ホロライブドリームス",
+        "categories": [
+          "anime",
+          "sports&racing",
+          "casual",
+          "performance",
+          "music_rhythm",
+          "music"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1386,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/game.qualiarts.hololive.dreams.com_20261125.webp",
+        "package_name": "game.qualiarts.hololive.dreams.com",
+        "title": "hololive Dreams",
+        "categories": [
+          "anime",
+          "casual",
+          "performance",
+          "music_rhythm",
+          "music"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1360,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.ludia.tmnt_20261125.webp",
+        "package_name": "com.ludia.tmnt",
+        "title": "Ninja Turtles: Legends",
         "categories": [
           "rpg",
+          "strategy",
+          "turn-based_rpg",
+          "role_playing"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1295,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/net.wargaming.wot.blitz_20261125.webp",
+        "package_name": "net.wargaming.wot.blitz",
+        "title": "World of Tanks Blitz™",
+        "categories": [
+          "action",
+          "strategy",
+          "shooter",
+          "vehicle_combat",
+          "war"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1290,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.archosaur.seareal.yslzm.gp_20261125.webp",
+        "package_name": "com.archosaur.seareal.yslzm.gp",
+        "title": "Life Makeover",
+        "categories": [
+          "anime",
+          "simulation",
+          "casual",
+          "building",
+          "life_simulation",
+          "lifestyle",
+          "dress-up"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 129,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.netmarble.sololv_20261125.webp",
+        "package_name": "com.netmarble.sololv",
+        "title": "Solo Leveling:Arise",
+        "categories": [
+          "action",
+          "anime",
+          "rpg",
+          "adventure",
           "role_playing",
-          "roguelike"
+          "action_role-playing"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1124,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.papegames.nn4.en_20261125.webp",
+        "package_name": "com.papegames.nn4.en",
+        "title": "Shining Nikki-Fashion Makeover",
+        "categories": [
+          "anime",
+          "simulation",
+          "casual",
+          "lifestyle",
+          "dress-up"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1302,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.ea.game.pvzfree_row_20261125.webp",
+        "package_name": "com.ea.game.pvzfree_row",
+        "title": "Plants vs. Zombies™",
+        "categories": [
+          "strategy",
+          "casual",
+          "tower_defense"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 83,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.netmarble.nanagb_20261125.webp",
+        "package_name": "com.netmarble.nanagb",
+        "title": "The Seven Deadly Sins",
+        "categories": [
+          "anime",
+          "rpg",
+          "strategy",
+          "casual",
+          "adventure",
+          "card",
+          "co-op",
+          "turn-based_rpg",
+          "role_playing"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1310,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.newstargames.retrobowl_20261125.webp",
+        "package_name": "com.newstargames.retrobowl",
+        "title": "Retro Bowl",
+        "categories": [
+          "simulation",
+          "strategy",
+          "sports&racing",
+          "sports",
+          "casual",
+          "american_football"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 52,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.garena.game.kgth_20261125.webp",
+        "package_name": "com.garena.game.kgth",
+        "title": "Garena RoV: Abyssal Rift",
+        "categories": [
+          "action",
+          "strategy",
+          "moba"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1382,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.blizzard.wtcg.hearthstone_20261125.webp",
+        "package_name": "com.blizzard.wtcg.hearthstone",
+        "title": "Hearthstone",
+        "categories": [
+          "strategy",
+          "adventure",
+          "card",
+          "roguelike",
+          "card_battler",
+          "single_player"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1296,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.bilibili.trickcal_20261125.webp",
+        "package_name": "com.bilibili.trickcal",
+        "title": "Trickcal:Chibi Go",
+        "categories": [
+          "anime",
+          "rpg",
+          "strategy",
+          "casual",
+          "role_playing"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1269,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.xd.etheria.gp.glb_20261125.webp",
+        "package_name": "com.xd.etheria.gp.glb",
+        "title": "Etheria: Restart",
+        "categories": [
+          "anime",
+          "rpg",
+          "strategy",
+          "adventure",
+          "turn-based_rpg",
+          "role_playing"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1245,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.netease.dfjssea_20261125.webp",
+        "package_name": "com.netease.dfjssea",
+        "title": "Racing Master",
+        "categories": [
+          "simulation",
+          "sports&racing",
+          "racing",
+          "driving",
+          "car_race"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1126,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.carxtech.carxdr2_20261125.webp",
+        "package_name": "com.carxtech.carxdr2",
+        "title": "CarX Drift Racing 2",
+        "categories": [
+          "simulation",
+          "sports&racing",
+          "racing",
+          "driving"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1417,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/cloudgame-icon/icon_Azurpromilia.webp",
+        "package_name": "com.Yostar.AzurpromiliaJP",
+        "title": "アズールプロミリア",
+        "categories": [
+          "action",
+          "anime",
+          "rpg",
+          "adventure",
+          "building",
+          "open_world",
+          "role_playing",
+          "action_role-playing"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 26,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.levelinfinite.hotta.gp_20261125.webp",
+        "package_name": "com.levelinfinite.hotta.gp",
+        "title": "Tower of Fantasy",
+        "categories": [
+          "action",
+          "anime",
+          "rpg",
+          "adventure",
+          "co-op",
+          "open_world",
+          "dress-up",
+          "role_playing",
+          "mmorpg",
+          "action_role-playing"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 51,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.garena.game.kgvn_20261125.webp",
+        "package_name": "com.garena.game.kgvn",
+        "title": "Garena Liên Quân Mobile",
+        "categories": [
+          "action",
+          "strategy",
+          "casual",
+          "moba"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1289,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.netease.harrypotter.na_20261125.webp",
+        "package_name": "com.netease.harrypotter.na",
+        "title": "Harry Potter: Magic Awakened™",
+        "categories": [
+          "rpg",
+          "strategy",
+          "casual",
+          "adventure",
+          "card",
+          "co-op",
+          "dress-up",
+          "action-strategy",
+          "role_playing"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1385,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.devsisters.cc_20261125.webp",
+        "package_name": "com.devsisters.cc",
+        "title": "CookieRun: Crumble - Idle RPG",
+        "categories": [
+          "rpg",
+          "strategy",
+          "casual",
+          "idle",
+          "role_playing"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1419,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/cloudgame-icon/icon_Grow_Castle.webp",
+        "package_name": "com.raongames.growcastle",
+        "title": "Grow Castle - Tower Defense",
+        "categories": [
+          "strategy",
+          "casual",
+          "idle",
+          "tower_defense",
+          "single_player"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1197,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.Sunborn.SnqxExilium.Glo_20261125.webp",
+        "package_name": "com.Sunborn.SnqxExilium.Glo",
+        "title": "GIRLS' FRONTLINE 2: EXILIUM",
+        "categories": [
+          "anime",
+          "rpg",
+          "strategy",
+          "war",
+          "turn-based_rpg",
+          "role_playing",
+          "tactical"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1380,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.netease.skzdhlrna_20261125.webp",
+        "package_name": "com.netease.skzdhlrna",
+        "title": "Lovebrush Chronicles",
+        "categories": [
+          "anime",
+          "simulation",
+          "casual",
+          "adventure",
+          "card",
+          "romance",
+          "dating",
+          "life",
+          "single_player"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1376,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.pikpok.hrc.play_20261125.webp",
+        "package_name": "com.pikpok.hrc.play",
+        "title": "Rival Stars Horse Racing",
+        "categories": [
+          "simulation",
+          "sports&racing",
+          "sports",
+          "casual",
+          "racing",
+          "tycoon"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1180,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.dgames.g65002005.google_20261125.webp",
+        "package_name": "com.dgames.g65002005.google",
+        "title": "CAPTAIN TSUBASA: ACE",
+        "categories": [
+          "action",
+          "anime",
+          "sports&racing",
+          "sports",
+          "casual",
+          "soccer"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 64,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.proximabeta.mf.uamo_20261125.webp",
+        "package_name": "com.proximabeta.mf.uamo",
+        "title": "Arena Breakout: Realistic FPS",
+        "categories": [
+          "action",
+          "strategy",
+          "casual",
+          "shooter",
+          "war",
+          "tactical_shooter",
+          "survival"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1300,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.bandainamcoent.dblegends_jp_20261125.webp",
+        "package_name": "com.bandainamcoent.dblegends_jp",
+        "title": "ドラゴンボール レジェンズ",
+        "categories": [
+          "action",
+          "anime",
+          "rpg",
+          "strategy",
+          "card",
+          "co-op",
+          "fighting"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1117,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.archosaur.sea.yslzm.gp_20261125.webp",
+        "package_name": "com.archosaur.sea.yslzm.gp",
+        "title": "Life Makeover",
+        "categories": [
+          "anime",
+          "simulation",
+          "casual",
+          "building",
+          "life_simulation",
+          "lifestyle",
+          "dress-up"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 78,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.je.supersus_20261125.webp",
+        "package_name": "com.je.supersus",
+        "title": "Super Sus",
+        "categories": [
+          "strategy",
+          "casual",
+          "party",
+          "asymmetrical_battle_arena"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 97,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.FishingPlanetLLC.FishingPlanet_20261125.webp",
+        "package_name": "com.FishingPlanetLLC.FishingPlanet",
+        "title": "Fishing Planet",
+        "categories": [
+          "simulation",
+          "sports",
+          "casual",
+          "fishing"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1348,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.sybogames.subway.surfers.game_20261125.webp",
+        "package_name": "com.sybogames.subway.surfers.game",
+        "title": "Subway Surfers City",
+        "categories": [
+          "action",
+          "casual",
+          "arcade",
+          "runner",
+          "platformer"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1346,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/io.supercent.linkedcubic_20261125.webp",
+        "package_name": "io.supercent.linkedcubic",
+        "title": "Snake Clash!",
+        "categories": [
+          "casual",
+          "action",
+          "io_game"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 43,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.miHoYo.tot.glb_20261125.webp",
+        "package_name": "com.miHoYo.tot.glb",
+        "title": "Tears of Themis",
+        "categories": [
+          "anime",
+          "simulation",
+          "casual",
+          "adventure",
+          "puzzle",
+          "card",
+          "romance",
+          "interactive_story"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 29,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.miHoYo.bh3oversea_20261125.webp",
+        "package_name": "com.miHoYo.bh3oversea",
+        "title": "Honkai Impact 3",
+        "categories": [
+          "action",
+          "anime",
+          "rpg",
+          "adventure",
+          "roguelike",
+          "role_playing",
+          "action_role-playing"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1350,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/jp.boi.mementomori.android_20261125.webp",
+        "package_name": "jp.boi.mementomori.android",
+        "title": "MementoMori: AFKRPG",
+        "categories": [
+          "anime",
+          "rpg",
+          "strategy",
+          "idle",
+          "idle_rpg",
+          "role_playing"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1293,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.panstudio.gplay.duetnightabyss.arpg.global_20261125.webp",
+        "package_name": "com.panstudio.gplay.duetnightabyss.arpg.global",
+        "title": "Duet Night Abyss",
+        "categories": [
+          "action",
+          "anime",
+          "rpg",
+          "shooter",
+          "adventure",
+          "co-op",
+          "role_playing",
+          "action_role-playing"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1285,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.garena.game.haikyu_20261125.webp",
+        "package_name": "com.garena.game.haikyu",
+        "title": "HAIKYU!! FLY HIGH",
+        "categories": [
+          "anime",
+          "rpg",
+          "simulation",
+          "strategy",
+          "sports",
+          "role_playing"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1237,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.smilegate.outerplane.stove.google_20261125.webp",
+        "package_name": "com.smilegate.outerplane.stove.google",
+        "title": "OUTERPLANE - Strategy Anime",
+        "categories": [
+          "anime",
+          "rpg",
+          "strategy",
+          "casual",
+          "adventure",
+          "turn-based_rpg",
+          "role_playing"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 89,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.chillyroom.soulknightprequel_20261125.webp",
+        "package_name": "com.chillyroom.soulknightprequel",
+        "title": "Soul Knight Prequel",
+        "categories": [
+          "action",
+          "rpg",
+          "adventure",
+          "co-op",
+          "role_playing",
+          "action_role-playing"
         ],
         "need_login_google": false,
         "status": 1
@@ -2372,6 +2952,7 @@
         "package_name": "com.com2us.probaseball3d.normal.freefull.google.global.android.common",
         "title": "컴투스프로야구2026",
         "categories": [
+          "simulation",
           "sports&racing",
           "sports",
           "baseball",
@@ -2381,42 +2962,131 @@
         "status": 1
       },
       {
-        "id": 1399,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/jp.gungho.pad_20261125.webp",
-        "package_name": "jp.gungho.pad",
-        "title": "パズル＆ドラゴンズ(Puzzle & Dragons)",
+        "id": 1251,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.h73.jhqyna_20261125.webp",
+        "package_name": "com.h73.jhqyna",
+        "title": "Once Human",
         "categories": [
+          "action",
+          "shooter",
+          "adventure",
+          "horror",
+          "building",
+          "co-op",
+          "open_world",
+          "action-adventure",
+          "sandbox",
+          "survival"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 12,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.ChillyRoom.DungeonShooter_20261125.webp",
+        "package_name": "com.ChillyRoom.DungeonShooter",
+        "title": "Soul Knight",
+        "categories": [
+          "action",
           "rpg",
-          "puzzle_role-playing",
+          "shooter",
+          "adventure",
+          "roguelike",
+          "co-op",
           "role_playing",
-          "match_3",
-          "casual",
-          "puzzle"
+          "action_role-playing"
         ],
         "need_login_google": false,
         "status": 1
       },
       {
-        "id": 1359,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.percent.royaldice_20261125.webp",
-        "package_name": "com.percent.royaldice",
-        "title": "Random Dice Defense : PvP TD",
+        "id": 1371,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.dmg.supermarket.simulator_20261125.webp",
+        "package_name": "com.dmg.supermarket.simulator",
+        "title": "Store Manager Simulator 3D",
         "categories": [
+          "simulation",
+          "casual",
+          "tycoon",
+          "management"
+        ],
+        "need_login_google": true,
+        "status": 1
+      },
+      {
+        "id": 1406,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.funplus.ts.global_20261125.webp",
+        "package_name": "com.funplus.ts.global",
+        "title": "Tiles Survive!",
+        "categories": [
+          "simulation",
           "strategy",
-          "tower_defense"
+          "war",
+          "tycoon",
+          "building",
+          "survival",
+          "single_player"
         ],
         "need_login_google": false,
         "status": 1
       },
       {
-        "id": 1355,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.netmarble.nanaori_20261125.webp",
-        "package_name": "com.netmarble.nanaori",
-        "title": "The Seven Deadly Sins: Origin",
+        "id": 1357,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.devsisters.cos_20261125.webp",
+        "package_name": "com.devsisters.cos",
+        "title": "CookieRun: OvenSmash",
+        "categories": [
+          "action",
+          "strategy",
+          "casual",
+          "moba"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1342,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.digitalextremes.warframemobile_20261125.webp",
+        "package_name": "com.digitalextremes.warframemobile",
+        "title": "Warframe",
+        "categories": [
+          "action",
+          "rpg",
+          "shooter",
+          "adventure",
+          "roguelike",
+          "co-op",
+          "open_world",
+          "action_role-playing"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1276,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.netease.racerna_20261125.webp",
+        "package_name": "com.netease.racerna",
+        "title": "Ace Racer",
+        "categories": [
+          "action",
+          "sports&racing",
+          "casual",
+          "racing",
+          "car_race"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1364,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.netmarble.monster2_20261125.webp",
+        "package_name": "com.netmarble.monster2",
+        "title": "MONGIL: STAR DIVE",
         "categories": [
           "action",
           "anime",
           "rpg",
+          "adventure",
           "role_playing",
           "action_role-playing"
         ],
@@ -2432,6 +3102,7 @@
           "action",
           "anime",
           "rpg",
+          "adventure",
           "role_playing",
           "action_role-playing"
         ],
@@ -2439,149 +3110,51 @@
         "status": 1
       },
       {
-        "id": 127,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.zy.wqmt.global_20261125.webp",
-        "package_name": "com.zy.wqmt.global",
-        "title": "Path to Nowhere",
+        "id": 1278,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.wemadeconnect.aos.lostdgl_20261125.webp",
+        "package_name": "com.wemadeconnect.aos.lostdgl",
+        "title": "Lost Sword",
         "categories": [
+          "anime",
           "rpg",
-          "anime",
-          "role_playing",
-          "tactical",
-          "tower_defense"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1276,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.netease.racerna_20261125.webp",
-        "package_name": "com.netease.racerna",
-        "title": "Ace Racer",
-        "categories": [
-          "sports&racing",
-          "racing",
-          "casual",
-          "car_race"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1124,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.papegames.nn4.en_20261125.webp",
-        "package_name": "com.papegames.nn4.en",
-        "title": "Shining Nikki-Fashion Makeover",
-        "categories": [
-          "simulation",
-          "anime",
-          "lifestyle",
-          "dress-up"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 52,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.garena.game.kgth_20261125.webp",
-        "package_name": "com.garena.game.kgth",
-        "title": "Garena RoV: Abyssal Rift",
-        "categories": [
           "strategy",
-          "moba"
+          "idle",
+          "idle_rpg",
+          "role_playing"
         ],
         "need_login_google": false,
         "status": 1
       },
       {
-        "id": 1391,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.netease.ko_20261125.webp",
-        "package_name": "com.netease.ko",
-        "title": "Knives Out",
+        "id": 126,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.pearlabyss.blackdesertm.gl_20261125.webp",
+        "package_name": "com.pearlabyss.blackdesertm.gl",
+        "title": "Black Desert Mobile",
         "categories": [
           "action",
-          "shooter",
-          "tactical_shooter",
-          "casual"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 26,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.levelinfinite.hotta.gp_20261125.webp",
-        "package_name": "com.levelinfinite.hotta.gp",
-        "title": "Tower of Fantasy",
-        "categories": [
-          "anime",
           "rpg",
+          "adventure",
+          "co-op",
+          "open_world",
+          "dress-up",
           "role_playing",
-          "mmorpg"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 29,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.miHoYo.bh3oversea_20261125.webp",
-        "package_name": "com.miHoYo.bh3oversea",
-        "title": "Honkai Impact 3",
-        "categories": [
-          "action",
-          "anime",
-          "rpg",
-          "role_playing",
+          "mmorpg",
           "action_role-playing"
         ],
         "need_login_google": false,
         "status": 1
       },
       {
-        "id": 1342,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.digitalextremes.warframemobile_20261125.webp",
-        "package_name": "com.digitalextremes.warframemobile",
-        "title": "Warframe",
+        "id": 1248,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.bandainamcoent.gget_WW_20261125.webp",
+        "package_name": "com.bandainamcoent.gget_WW",
+        "title": "SD Gundam G Generation ETERNAL",
         "categories": [
-          "action"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1312,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.netease.nshmsea_20261125.webp",
-        "package_name": "com.netease.nshmsea",
-        "title": "SWORD OF JUSTICE",
-        "categories": [
-          "rpg",
           "anime",
-          "role_playing",
-          "mmorpg"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1311,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.ujoy.reso_20261125.webp",
-        "package_name": "com.ujoy.reso",
-        "title": "Resonance Solstice",
-        "categories": [
           "rpg",
-          "role_playing",
-          "mmorpg"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1250,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.haoplay.game.and.exilium_20261125.webp",
-        "package_name": "com.haoplay.game.and.exilium",
-        "title": "GIRLS' FRONTLINE 2: EXILIUM",
-        "categories": [
-          "rpg",
-          "anime",
+          "strategy",
+          "war",
+          "turn-based_rpg",
           "role_playing",
           "tactical"
         ],
@@ -2589,41 +3162,19 @@
         "status": 1
       },
       {
-        "id": 1120,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.supercell.squad_20261125.webp",
-        "package_name": "com.supercell.squad",
-        "title": "Squad Busters",
+        "id": 1238,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.VS.SteelAndFlesh2_20261125.webp",
+        "package_name": "com.VS.SteelAndFlesh2",
+        "title": "Steel And Flesh 2",
         "categories": [
           "action",
-          "casual",
-          "io_game"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1117,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.archosaur.sea.yslzm.gp_20261125.webp",
-        "package_name": "com.archosaur.sea.yslzm.gp",
-        "title": "Life Makeover",
-        "categories": [
+          "rpg",
           "simulation",
-          "casual",
-          "anime",
-          "lifestyle",
-          "dress-up"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 71,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/cloudgame-icon/icon_Just-Rally-3%3A-World-Tour.webp",
-        "package_name": "com.MassolaRacing.JustRally3",
-        "title": "Just Rally 3: World Tour",
-        "categories": [
-          "sports&racing",
-          "racing"
+          "strategy",
+          "adventure",
+          "war",
+          "open_world",
+          "action_role-playing"
         ],
         "need_login_google": false,
         "status": 1
@@ -2634,128 +3185,78 @@
         "package_name": "io.supercent.pizzaidle",
         "title": "Pizza Ready!",
         "categories": [
-          "casual",
           "simulation",
-          "management",
-          "restaurant"
+          "casual",
+          "idle",
+          "tycoon",
+          "restaurant",
+          "management"
         ],
         "need_login_google": false,
         "status": 1
       },
       {
-        "id": 1295,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/net.wargaming.wot.blitz_20261125.webp",
-        "package_name": "net.wargaming.wot.blitz",
-        "title": "World of Tanks Blitz™",
+        "id": 127,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.zy.wqmt.global_20261125.webp",
+        "package_name": "com.zy.wqmt.global",
+        "title": "Path to Nowhere",
         "categories": [
-          "action",
-          "shooter",
-          "vehicle_combat"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1132,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.devsisters.cba_20261125.webp",
-        "package_name": "com.devsisters.cba",
-        "title": "CookieRun: Tower of Adventures",
-        "categories": [
-          "action",
-          "action-adventure",
-          "adventure"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1095,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.ubisoft.the.division.mobile.combat.shooting.open.world.rpg_20261125.webp",
-        "package_name": "com.ubisoft.the.division.mobile.combat.shooting.open.world.rpg",
-        "title": "The Division Resurgence",
-        "categories": [
-          "action",
-          "shooter",
-          "tactical_shooter"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 51,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.garena.game.kgvn_20261125.webp",
-        "package_name": "com.garena.game.kgvn",
-        "title": "Garena Liên Quân Mobile",
-        "categories": [
-          "strategy",
-          "moba",
-          "casual"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1275,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/sea.com.iwplay.p5x_20261125.webp",
-        "package_name": "sea.com.iwplay.p5x",
-        "title": "Persona5: The Phantom X™",
-        "categories": [
-          "rpg",
           "anime",
-          "action",
+          "rpg",
+          "strategy",
+          "roguelike",
           "role_playing",
-          "turn-based_rpg"
-        ],
-        "need_login_google": true,
-        "status": 1
-      },
-      {
-        "id": 1406,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.funplus.ts.global_20261125.webp",
-        "package_name": "com.funplus.ts.global",
-        "title": "Tiles Survive!",
-        "categories": [
-          "strategy",
-          "single_player"
+          "tower_defense",
+          "tactical"
         ],
         "need_login_google": false,
         "status": 1
       },
       {
-        "id": 97,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.FishingPlanetLLC.FishingPlanet_20261125.webp",
-        "package_name": "com.FishingPlanetLLC.FishingPlanet",
-        "title": "Fishing Planet",
+        "id": 1178,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.Shooter.ModernWarfront_20261125.webp",
+        "package_name": "com.Shooter.ModernWarfront",
+        "title": "MWT: Tank Battles",
+        "categories": [
+          "action",
+          "simulation",
+          "shooter",
+          "vehicle_combat",
+          "war"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 95,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.gameark.ggplay.lonsea_20261125.webp",
+        "package_name": "com.gameark.ggplay.lonsea",
+        "title": "The Legend of Neverland",
+        "categories": [
+          "action",
+          "anime",
+          "rpg",
+          "adventure",
+          "co-op",
+          "open_world",
+          "dress-up",
+          "role_playing",
+          "mmorpg",
+          "action_role-playing"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 71,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/cloudgame-icon/icon_Just-Rally-3%3A-World-Tour.webp",
+        "package_name": "com.MassolaRacing.JustRally3",
+        "title": "Just Rally 3: World Tour",
         "categories": [
           "simulation",
-          "casual",
-          "fishing"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1387,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/game.qualiarts.hololive.dreams.jp_20261125.webp",
-        "package_name": "game.qualiarts.hololive.dreams.jp",
-        "title": "ホロライブドリームス",
-        "categories": [
-          "music",
-          "performance",
-          "sports&racing"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1293,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.panstudio.gplay.duetnightabyss.arpg.global_20261125.webp",
-        "package_name": "com.panstudio.gplay.duetnightabyss.arpg.global",
-        "title": "Duet Night Abyss",
-        "categories": [
-          "rpg",
-          "anime",
-          "role_playing"
+          "sports&racing",
+          "racing",
+          "driving"
         ],
         "need_login_google": false,
         "status": 1
@@ -2768,34 +3269,200 @@
         "categories": [
           "action",
           "shooter",
+          "battle_royale",
           "tactical_shooter"
         ],
         "need_login_google": false,
         "status": 1
       },
       {
-        "id": 1371,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.dmg.supermarket.simulator_20261125.webp",
-        "package_name": "com.dmg.supermarket.simulator",
-        "title": "Store Manager Simulator 3D",
+        "id": 1399,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/jp.gungho.pad_20261125.webp",
+        "package_name": "jp.gungho.pad",
+        "title": "パズル＆ドラゴンズ(Puzzle & Dragons)",
         "categories": [
-          "simulation",
+          "rpg",
+          "strategy",
           "casual",
-          "management"
+          "puzzle",
+          "puzzle_role-playing",
+          "co-op",
+          "role_playing",
+          "match_3"
         ],
-        "need_login_google": true,
+        "need_login_google": false,
         "status": 1
       },
       {
-        "id": 1285,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.garena.game.haikyu_20261125.webp",
-        "package_name": "com.garena.game.haikyu",
-        "title": "HAIKYU!! FLY HIGH",
+        "id": 1312,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.netease.nshmsea_20261125.webp",
+        "package_name": "com.netease.nshmsea",
+        "title": "SWORD OF JUSTICE",
         "categories": [
+          "action",
+          "anime",
           "rpg",
+          "adventure",
+          "building",
+          "co-op",
+          "open_world",
+          "dress-up",
+          "role_playing",
+          "mmorpg",
+          "action_role-playing"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1250,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.haoplay.game.and.exilium_20261125.webp",
+        "package_name": "com.haoplay.game.and.exilium",
+        "title": "GIRLS' FRONTLINE 2: EXILIUM",
+        "categories": [
+          "anime",
+          "rpg",
+          "strategy",
+          "war",
+          "turn-based_rpg",
+          "role_playing",
+          "tactical"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1241,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.crunchyroll.eminenceinshadowrpg_20261125.webp",
+        "package_name": "com.crunchyroll.eminenceinshadowrpg",
+        "title": "The Eminence in Shadow RPG",
+        "categories": [
+          "anime",
+          "rpg",
+          "strategy",
+          "casual",
+          "adventure",
+          "action-strategy",
           "role_playing"
         ],
         "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1149,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.xd.ssrpgen_20261125.webp",
+        "package_name": "com.xd.ssrpgen",
+        "title": "Sword of Convallaria",
+        "categories": [
+          "anime",
+          "rpg",
+          "strategy",
+          "adventure",
+          "war",
+          "turn-based_rpg",
+          "role_playing",
+          "tactical",
+          "single_player"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1132,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.devsisters.cba_20261125.webp",
+        "package_name": "com.devsisters.cba",
+        "title": "CookieRun: Tower of Adventures",
+        "categories": [
+          "action",
+          "rpg",
+          "adventure",
+          "co-op",
+          "action-adventure",
+          "action_role-playing"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1095,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.ubisoft.the.division.mobile.combat.shooting.open.world.rpg_20261125.webp",
+        "package_name": "com.ubisoft.the.division.mobile.combat.shooting.open.world.rpg",
+        "title": "The Division Resurgence",
+        "categories": [
+          "action",
+          "rpg",
+          "shooter",
+          "adventure",
+          "co-op",
+          "open_world",
+          "tactical_shooter",
+          "action_role-playing"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1432,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/cloudgame-icon/icon_Mahjong_Blast.webp",
+        "package_name": "com.nebula.mahjongtile",
+        "title": "Mahjong Blast",
+        "categories": [
+          "puzzle",
+          "single_player",
+          "casual",
+          "board"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1362,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.phanotek.wingsofduty_20261125.webp",
+        "package_name": "com.phanotek.wingsofduty",
+        "title": "Gunship Sequel: WW2",
+        "categories": [
+          "action",
+          "simulation",
+          "casual",
+          "shooter",
+          "vehicle_combat",
+          "war"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1359,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.percent.royaldice_20261125.webp",
+        "package_name": "com.percent.royaldice",
+        "title": "Random Dice Defense : PvP TD",
+        "categories": [
+          "strategy",
+          "casual",
+          "co-op",
+          "tower_defense"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1275,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/sea.com.iwplay.p5x_20261125.webp",
+        "package_name": "sea.com.iwplay.p5x",
+        "title": "Persona5: The Phantom X™",
+        "categories": [
+          "action",
+          "anime",
+          "rpg",
+          "simulation",
+          "strategy",
+          "adventure",
+          "romance",
+          "life_simulation",
+          "turn-based_rpg",
+          "role_playing"
+        ],
+        "need_login_google": true,
         "status": 1
       },
       {
@@ -2804,24 +3471,12 @@
         "package_name": "com.sunborn.girlsfrontline.en",
         "title": "Girls' Frontline",
         "categories": [
+          "anime",
+          "rpg",
           "strategy",
           "casual",
-          "anime",
+          "war",
           "tactical"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 95,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.gameark.ggplay.lonsea_20261125.webp",
-        "package_name": "com.gameark.ggplay.lonsea",
-        "title": "The Legend of Neverland",
-        "categories": [
-          "rpg",
-          "anime",
-          "role_playing",
-          "mmorpg"
         ],
         "need_login_google": false,
         "status": 1
@@ -2838,31 +3493,20 @@
         "status": 1
       },
       {
-        "id": 1149,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.xd.ssrpgen_20261125.webp",
-        "package_name": "com.xd.ssrpgen",
-        "title": "Sword of Convallaria",
+        "id": 1402,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/jp.grenge.pocolondungeons_20261125.webp",
+        "package_name": "jp.grenge.pocolondungeons",
+        "title": "ポコロンダンジョンズ",
         "categories": [
+          "anime",
           "rpg",
-          "tactical",
-          "single_player",
-          "role_playing"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1414,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.dena.a12020519_20261125.webp",
-        "package_name": "com.dena.a12020519",
-        "title": "逆転オセロニア",
-        "categories": [
+          "adventure",
+          "puzzle",
           "puzzle_role-playing",
+          "co-op",
           "role_playing",
-          "rpg",
-          "casual",
-          "single_player",
-          "anime"
+          "match_3",
+          "single_player"
         ],
         "need_login_google": false,
         "status": 1
@@ -2875,98 +3519,28 @@
         "categories": [
           "action",
           "casual",
+          "shooter",
+          "battle_royale",
           "io_game"
         ],
         "need_login_google": false,
         "status": 1
       },
       {
-        "id": 43,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.miHoYo.tot.glb_20261125.webp",
-        "package_name": "com.miHoYo.tot.glb",
-        "title": "Tears of Themis",
+        "id": 1311,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.ujoy.reso_20261125.webp",
+        "package_name": "com.ujoy.reso",
+        "title": "Resonance Solstice",
         "categories": [
           "anime",
+          "rpg",
           "simulation",
-          "casual",
+          "strategy",
           "adventure",
-          "interactive_story"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1380,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.netease.skzdhlrna_20261125.webp",
-        "package_name": "com.netease.skzdhlrna",
-        "title": "Lovebrush Chronicles",
-        "categories": [
-          "simulation",
-          "life",
-          "dating",
-          "casual",
-          "single_player",
-          "anime"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1362,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.phanotek.wingsofduty_20261125.webp",
-        "package_name": "com.phanotek.wingsofduty",
-        "title": "Gunship Sequel: WW2",
-        "categories": [
-          "action",
-          "casual",
-          "shooter",
-          "vehicle_combat"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1248,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.bandainamcoent.gget_WW_20261125.webp",
-        "package_name": "com.bandainamcoent.gget_WW",
-        "title": "SD Gundam G Generation ETERNAL",
-        "categories": [
-          "rpg",
-          "anime",
+          "card",
+          "tycoon",
           "role_playing",
-          "tactical"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1241,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.crunchyroll.eminenceinshadowrpg_20261125.webp",
-        "package_name": "com.crunchyroll.eminenceinshadowrpg",
-        "title": "The Eminence in Shadow RPG",
-        "categories": [
-          "rpg",
-          "anime",
-          "casual",
-          "role_playing",
-          "action-strategy"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1402,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/jp.grenge.pocolondungeons_20261125.webp",
-        "package_name": "jp.grenge.pocolondungeons",
-        "title": "ポコロンダンジョンズ",
-        "categories": [
-          "rpg",
-          "role_playing",
-          "puzzle_role-playing",
-          "puzzle",
-          "match_3",
-          "single_player",
-          "anime"
+          "mmorpg"
         ],
         "need_login_google": false,
         "status": 1
@@ -2977,7 +3551,11 @@
         "package_name": "com.tentree.gp.un.mecharashi",
         "title": "Mecharashi",
         "categories": [
+          "anime",
           "rpg",
+          "strategy",
+          "war",
+          "turn-based_rpg",
           "role_playing",
           "tactical"
         ],
@@ -2985,14 +3563,71 @@
         "status": 1
       },
       {
-        "id": 126,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.pearlabyss.blackdesertm.gl_20261125.webp",
-        "package_name": "com.pearlabyss.blackdesertm.gl",
-        "title": "Black Desert Mobile",
+        "id": 1414,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.dena.a12020519_20261125.webp",
+        "package_name": "com.dena.a12020519",
+        "title": "逆転オセロニア",
         "categories": [
+          "anime",
           "rpg",
+          "strategy",
+          "casual",
+          "puzzle",
+          "puzzle_role-playing",
+          "board",
           "role_playing",
-          "mmorpg"
+          "single_player"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1405,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.gemego.playtexasfree_20261125.webp",
+        "package_name": "com.gemego.playtexasfree",
+        "title": "Texas Hold'em Poker: Offline",
+        "categories": [
+          "strategy",
+          "casual",
+          "card",
+          "board",
+          "single_player"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1373,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.genmugame.prometheus_20261125.webp",
+        "package_name": "com.genmugame.prometheus",
+        "title": "ALLfiring: Voxel Action RPG",
+        "categories": [
+          "action",
+          "anime",
+          "rpg",
+          "adventure",
+          "puzzle",
+          "role_playing",
+          "sandbox",
+          "action_role-playing",
+          "platformer"
+        ],
+        "need_login_google": false,
+        "status": 1
+      },
+      {
+        "id": 1286,
+        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.netmarble.skiagb_20261125.webp",
+        "package_name": "com.netmarble.skiagb",
+        "title": "Seven Knights Idle Adventure",
+        "categories": [
+          "anime",
+          "rpg",
+          "strategy",
+          "casual",
+          "idle",
+          "idle_rpg",
+          "role_playing"
         ],
         "need_login_google": false,
         "status": 1
@@ -3005,46 +3640,12 @@
         "categories": [
           "anime",
           "rpg",
-          "mmorpg",
-          "role_playing"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1405,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.gemego.playtexasfree_20261125.webp",
-        "package_name": "com.gemego.playtexasfree",
-        "title": "Texas Hold'em Poker: Offline",
-        "categories": [
-          "casual",
-          "single_player"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1373,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.genmugame.prometheus_20261125.webp",
-        "package_name": "com.genmugame.prometheus",
-        "title": "ALLfiring: Voxel Action RPG",
-        "categories": [
-          "rpg",
-          "role_playing"
-        ],
-        "need_login_google": false,
-        "status": 1
-      },
-      {
-        "id": 1286,
-        "icon_url": "https://cloudmoon-1305370474.cos.ap-singapore.myqcloud.com/game-icons/com.netmarble.skiagb_20261125.webp",
-        "package_name": "com.netmarble.skiagb",
-        "title": "Seven Knights Idle Adventure",
-        "categories": [
-          "rpg",
-          "anime",
+          "adventure",
+          "co-op",
+          "open_world",
+          "dress-up",
           "role_playing",
-          "idle_rpg"
+          "mmorpg"
         ],
         "need_login_google": false,
         "status": 1
@@ -3052,5 +3653,5 @@
     ]
   },
   "message": "Success",
-  "_catalog_updated": "2026-12-21 17:58 UTC"
+  "_catalog_updated": "2026-12-28 19:11 UTC"
 }
